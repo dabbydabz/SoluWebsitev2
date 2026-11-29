@@ -12,7 +12,6 @@ const post: Post = {
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800&q=85",
   readTime: "6 min read",
-  trending: true,
   content: `
 <p>No, starting HRT at 45 to 59 did not raise heart disease risk for healthy women in a large new study of modern treatment. A preliminary study of 52,330 women, <a href="https://newsroom.heart.org/news/long-term-study-finds-modern-hormone-replacement-therapy-not-linked-to-heart-disease-risk" target="_blank" rel="noopener noreferrer">presented at the American Heart Association's Scientific Sessions in November 2026</a>, found heart disease events in 4.4% of users and 4.6% of non-users over about 12 years.</p>
 

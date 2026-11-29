@@ -110,6 +110,9 @@ import canYouHaveAPeriodWithoutOvulating from "./articles/can-you-have-a-period-
 import whyIsMyAsthmaWorseBeforeMyPeriod from "./articles/why-is-my-asthma-worse-before-my-period"
 import doesBreathworkActuallyReduceStress from "./articles/does-breathwork-actually-reduce-stress"
 import canYouSwimOnYourPeriod from "./articles/can-you-swim-on-your-period"
+import howToKeepExercisingAfterAFitnessChallenge from "./articles/how-to-keep-exercising-after-a-fitness-challenge"
+import bestExerciseForPerimenopause from "./articles/best-exercise-for-perimenopause"
+import howMuchProteinDoWomenActuallyNeed from "./articles/how-much-protein-do-women-actually-need"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -223,6 +226,9 @@ export const posts: Post[] = [
   whyIsMyAsthmaWorseBeforeMyPeriod,
   doesBreathworkActuallyReduceStress,
   canYouSwimOnYourPeriod,
+  howToKeepExercisingAfterAFitnessChallenge,
+  bestExerciseForPerimenopause,
+  howMuchProteinDoWomenActuallyNeed,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

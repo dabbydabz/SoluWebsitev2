@@ -25,7 +25,7 @@ const post: Post = {
   <li>Progressive overload, gradually increasing weight, reps, or training volume over time</li>
   <li>Consistent training frequency, hitting each muscle group often enough to drive adaptation</li>
   <li>Sufficient recovery between sessions, including sleep quality</li>
-  <li>Total protein intake around 1.6 grams per kilogram of body weight daily</li>
+  <li><a href="/blog/how-much-protein-do-women-actually-need">Total protein intake</a> around 1.6 grams per kilogram of body weight daily</li>
   <li>Training to a meaningful level of effort, not necessarily to complete failure</li>
 </ul>
 <p><a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu</a> does not tell a woman to skip heavy lifting outside a specific cycle phase; it logs training load, sleep, and how a session actually felt, so decisions about intensity stay grounded in that day's data rather than a blanket cycle-based rule.</p>
