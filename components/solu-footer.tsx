@@ -23,6 +23,7 @@ export function SoluFooter() {
               { label: "Why Solu", href: "/#why-solu" },
               { label: "Our Story", href: "/our-story" },
               { label: "Health Blog", href: "/blog" },
+              { label: "Early Access", href: "/early-access" },
               { label: "FAQ", href: "/#faq" },
               { label: "Help Centre", href: "/help" },
               { label: "Careers", href: "/careers" },
