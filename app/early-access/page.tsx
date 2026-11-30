@@ -103,7 +103,7 @@ export default function EarlyAccessPage() {
               Early access
             </div>
 
-            <h1 className="text-[11vw] sm:text-6xl font-black text-gray-900 leading-[1.1] tracking-tight mb-4 max-w-xl">
+            <h1 className="text-[7.5vw] sm:text-5xl font-black text-gray-900 leading-[1.15] tracking-tight mb-4">
               The <span className="text-[1.25em] font-light">biggest</span> upgrade<br />to women&apos;s wellness
             </h1>
 
