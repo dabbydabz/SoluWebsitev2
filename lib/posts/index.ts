@@ -114,6 +114,7 @@ import howToKeepExercisingAfterAFitnessChallenge from "./articles/how-to-keep-ex
 import bestExerciseForPerimenopause from "./articles/best-exercise-for-perimenopause"
 import howMuchProteinDoWomenActuallyNeed from "./articles/how-much-protein-do-women-actually-need"
 import isBloodSugarLowerInTheFollicularPhase from "./articles/is-blood-sugar-lower-in-the-follicular-phase"
+import doesCoffeeMakePeriodCrampsWorse from "./articles/does-coffee-make-period-cramps-worse"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -231,6 +232,7 @@ export const posts: Post[] = [
   bestExerciseForPerimenopause,
   howMuchProteinDoWomenActuallyNeed,
   isBloodSugarLowerInTheFollicularPhase,
+  doesCoffeeMakePeriodCrampsWorse,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

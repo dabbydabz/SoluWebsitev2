@@ -36,7 +36,7 @@ const post: Post = {
 <tr><td>Wholegrain cereals (phytic acid)</td><td>Can reduce absorption</td><td>NHS</td></tr>
 <tr><td>Tablets on alternate days</td><td>Fewer stomach side effects</td><td>2023 trial</td></tr>
 </tbody></table></div>
-<p>Drinking tea or coffee away from iron-rich meals is the simplest change for most women. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu's period-week food suggestions</a> put iron-rich meals forward during the menstrual phase. Meals for the rest of the month are covered in the guide to <a href="/blog/eating-for-your-cycle">eating for each phase of the cycle</a>.</p>
+<p>Drinking tea or coffee away from iron-rich meals is the simplest change for most women. Whether coffee also affects cramps is covered in <a href="/blog/does-coffee-make-period-cramps-worse">whether coffee makes period cramps worse</a>. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu's period-week food suggestions</a> put iron-rich meals forward during the menstrual phase. Meals for the rest of the month are covered in the guide to <a href="/blog/eating-for-your-cycle">eating for each phase of the cycle</a>.</p>
 
 <h2>Should You Take an Iron Supplement for Heavy Periods?</h2>
 <p>An iron supplement is worth discussing with a GP if periods are heavy, but taking one without a blood test is not advised. The NHS says women with heavy periods may need supplements, and that doses over 20mg can cause constipation, nausea and stomach pain. The JAMA review lists oral iron, daily or on alternate days, as first-line treatment for confirmed deficiency.</p>
