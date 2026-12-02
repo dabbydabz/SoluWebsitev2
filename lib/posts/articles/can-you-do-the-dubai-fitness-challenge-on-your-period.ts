@@ -8,7 +8,7 @@ const post: Post = {
   category: "Movement",
   phase: "Menstrual",
   interests: ["Movement"],
-  topics: [],
+  topics: ["Yoga", "Strength"],
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=800&q=85",
   readTime: "6 min read",

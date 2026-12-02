@@ -8,7 +8,7 @@ const post: Post = {
   category: "Hormonal Health",
   phase: "Luteal",
   interests: ["Hormonal Health"],
-  topics: [],
+  topics: ["Hormonal balance"],
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=85",
   readTime: "6 min read",
