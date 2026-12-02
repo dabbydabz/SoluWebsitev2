@@ -117,6 +117,7 @@ import isBloodSugarLowerInTheFollicularPhase from "./articles/is-blood-sugar-low
 import doesCoffeeMakePeriodCrampsWorse from "./articles/does-coffee-make-period-cramps-worse"
 import doYouEatLessAroundOvulation from "./articles/do-you-eat-less-around-ovulation"
 import doesExerciseFeelHarderInTheLutealPhase from "./articles/does-exercise-feel-harder-in-the-luteal-phase"
+import canBreathingExercisesHelpHotFlushes from "./articles/can-breathing-exercises-help-hot-flushes"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -237,6 +238,7 @@ export const posts: Post[] = [
   doesCoffeeMakePeriodCrampsWorse,
   doYouEatLessAroundOvulation,
   doesExerciseFeelHarderInTheLutealPhase,
+  canBreathingExercisesHelpHotFlushes,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
