@@ -46,7 +46,7 @@ const post: Post = {
 <ul>
   <li>Routine GP: appetite that stays low all month, not only around ovulation.</li>
   <li>GP as soon as possible: weight loss without trying plus other symptoms.</li>
-  <li>Prompt advice, through NHS 111 if a GP is unavailable: eating very little alongside fainting, dizziness or a racing heart, physical signs the <a href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/" target="_blank" rel="noopener noreferrer">NHS links to eating disorders</a>.</li>
+  <li>Prompt advice from a GP or urgent care clinic (NHS 111 in the UK): eating very little alongside fainting, dizziness or a racing heart, physical signs the <a href="https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/behaviours/eating-disorders/overview/" target="_blank" rel="noopener noreferrer">NHS links to eating disorders</a>.</li>
 </ul>
 
 <h2>Key Takeaways</h2>

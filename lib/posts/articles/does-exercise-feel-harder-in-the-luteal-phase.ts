@@ -42,9 +42,9 @@ const post: Post = {
 <p>Five 30-minute brisk sessions plus two short strength sessions meet those minimums, and the same week can stay in place before a period with the pace eased rather than sessions dropped. The <a href="/blog/how-to-train-with-your-cycle">guide to training with your cycle</a> sets out each phase. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu's phase-matched training ideas</a> pair the weeks before a period with sessions that scale by feel.</p>
 
 <h2>When Should You Stop Exercising and Get Help?</h2>
-<p>Stop exercising and call 999 for sudden chest pain that does not go away, or chest pain with sweating, sickness, light-headedness or breathlessness, as the <a href="https://www.nhs.uk/symptoms/chest-pain/" target="_blank" rel="noopener noreferrer">NHS chest pain page</a> advises. These are not normal effects of any cycle phase.</p>
+<p>Stop exercising and call <a href="https://u.ae/en/information-and-services/justice-safety-and-the-law/safety/handling-emergencies" target="_blank" rel="noopener noreferrer">998 for an ambulance in the UAE</a> (999 in the UK) for sudden chest pain that does not go away, or chest pain with sweating, sickness, light-headedness or breathlessness, as the <a href="https://www.nhs.uk/symptoms/chest-pain/" target="_blank" rel="noopener noreferrer">NHS chest pain page</a> advises. These are not normal effects of any cycle phase.</p>
 <ul>
-  <li>Call 999: confusion, hot skin that is not sweating, a fast heartbeat or a seizure in the heat, which the <a href="https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/" target="_blank" rel="noopener noreferrer">NHS lists as signs of heatstroke</a>.</li>
+  <li>Call 998 (999 in the UK): confusion, hot skin that is not sweating, a fast heartbeat or a seizure in the heat, which the <a href="https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/" target="_blank" rel="noopener noreferrer">NHS lists as signs of heatstroke</a>.</li>
   <li>Routine GP: tiredness that makes exercise feel hard all month, not only before a period.</li>
   <li>Routine GP: premenstrual symptoms that stop usual training or daily life for several cycles.</li>
 </ul>

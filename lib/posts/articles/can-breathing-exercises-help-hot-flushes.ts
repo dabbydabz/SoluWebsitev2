@@ -44,7 +44,7 @@ const post: Post = {
 <ul>
   <li>Routine GP: hot flushes, sleep loss or low mood that affect work or home life.</li>
   <li>GP check: any vaginal bleeding after 12 months without a period.</li>
-  <li>Call 999: chest pain that does not go away, or chest pain with sweating, sickness or breathlessness, which the <a href="https://www.nhs.uk/symptoms/chest-pain/" target="_blank" rel="noopener noreferrer">NHS treats as a possible heart attack</a> rather than a hot flush.</li>
+  <li>Call <a href="https://u.ae/en/information-and-services/justice-safety-and-the-law/safety/handling-emergencies" target="_blank" rel="noopener noreferrer">998 for an ambulance in the UAE</a> (999 in the UK): chest pain that does not go away, or chest pain with sweating, sickness or breathlessness, which the <a href="https://www.nhs.uk/symptoms/chest-pain/" target="_blank" rel="noopener noreferrer">NHS treats as a possible heart attack</a> rather than a hot flush.</li>
 </ul>
 
 <h2>Key Takeaways</h2>

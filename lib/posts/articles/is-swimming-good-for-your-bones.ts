@@ -20,7 +20,7 @@ const post: Post = {
 <h2>Does Swimming Increase Bone Density?</h2>
 <p>Swimming does not appear to increase bone density, but it does not reduce it at the spine or hip either. Bone mineral density (BMD) is a measure of how much mineral bone contains, used to assess the risk of osteoporosis, where bones become weak and break easily. The 2024 Sports Medicine review pooled human studies and found swimmers' BMD at the lumbar spine, hip and femoral neck matched non-athletes'.</p>
 <p>The shin was the exception: swimmers' tibia had a larger cross-section but thinner cortical bone, the hard outer layer. The <a href="https://pubmed.ncbi.nlm.nih.gov/38900358/" target="_blank" rel="noopener noreferrer">authors concluded</a>: "Swimming seems to affect bone health differently according to anatomical region." They found no negative effect at other sites.</p>
-<p>Turning this into a routine means planning which days carry the bone-loading work. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu</a> is a women's wellness app that maps cycle-phase-aware guidance across movement, nutrition, sleep, and energy, built for women tracking hormonal, cycle, and premenstrual symptoms. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu's phase-matched movement plan</a> places resistance sessions where strength tends to peak, around a regular swim.</p>
+<p>Turning this into a routine means planning which days carry the bone-loading work. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu</a> is a women's wellness app that maps cycle-phase-aware guidance across movement, nutrition, sleep, and energy, built for women tracking hormonal, cycle, and premenstrual symptoms. <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu's phase-matched movement plan</a> suggests resistance sessions for each cycle phase, planned around a regular swim.</p>
 
 <h2>How Does Swimming Compare With Other Exercise for Bones?</h2>
 <p>Swimming builds less bone than impact sports and strength training, though it matches being inactive. The 2018 Journal of Sports Sciences meta-analysis of adults aged 18 to 30 found swimmers had similar BMD to non-athletes but lower BMD than high-impact athletes at the whole body, femoral neck and lumbar spine.</p>
@@ -43,8 +43,8 @@ const post: Post = {
 <h2>When Should You See a Doctor About Bone Health?</h2>
 <p>See a GP if you are worried about osteoporosis risk, have back pain that is not improving after a few weeks, or notice your spine curving or posture becoming hunched, the NHS advises. A GP can assess risk and may arrange a bone density (DEXA) scan.</p>
 <ul>
-  <li>Urgent GP or NHS 111: pain after a recent fall or injury that is not getting better.</li>
-  <li>Call 999 or go to A&E: severe pain after a fall or injury.</li>
+  <li>Urgent GP or urgent care clinic (NHS 111 in the UK): pain after a recent fall or injury that is not getting better.</li>
+  <li>Call <a href="https://u.ae/en/information-and-services/justice-safety-and-the-law/safety/handling-emergencies" target="_blank" rel="noopener noreferrer">998 for an ambulance in the UAE</a> (999 in the UK) or go to an emergency department: severe pain after a fall or injury.</li>
   <li>Doctor or physiotherapist first: before starting impact exercise after several broken bones or while recovering from one, as the Royal Osteoporosis Society advises.</li>
 </ul>
 

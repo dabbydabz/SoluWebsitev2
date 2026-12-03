@@ -46,7 +46,7 @@ const post: Post = {
 <ul>
   <li>Routine GP: blurred vision, cuts that heal slowly, or repeated thrush.</li>
   <li>Routine GP: symptoms that persist all month rather than in one phase.</li>
-  <li>Call 999 or go to A&E: being sick, stomach pain, deep breathing, fruity-smelling breath or confusion, which the <a href="https://www.nhs.uk/conditions/diabetic-ketoacidosis/" target="_blank" rel="noopener noreferrer">NHS lists as signs of diabetic ketoacidosis</a>.</li>
+  <li>Call <a href="https://u.ae/en/information-and-services/justice-safety-and-the-law/safety/handling-emergencies" target="_blank" rel="noopener noreferrer">998 for an ambulance in the UAE</a> (999 in the UK) or go to an emergency department: being sick, stomach pain, deep breathing, fruity-smelling breath or confusion, which the <a href="https://www.nhs.uk/conditions/diabetic-ketoacidosis/" target="_blank" rel="noopener noreferrer">NHS lists as signs of diabetic ketoacidosis</a>.</li>
 </ul>
 
 <h2>Key Takeaways</h2>

@@ -42,7 +42,7 @@ const post: Post = {
 <p><a href="https://www.acog.org/womens-health/faqs/dysmenorrhea-painful-periods" target="_blank" rel="noopener noreferrer">ACOG advises</a> taking NSAIDs at the first sign of a period or pain, usually for only 1 or 2 days, and exercising most days of the week. The <a href="https://www.nhs.uk/symptoms/period-pain/" target="_blank" rel="noopener noreferrer">NHS period pain page</a>, last reviewed in March 2026, adds a warm bath, a heat pad and gentle exercise such as swimming or walking, with no advice on caffeine. A ranked comparison of remedies is in <a href="/blog/what-helps-period-cramps-the-fastest">what helps period cramps the fastest</a>.</p>
 
 <h2>When Should Period Pain Be Checked by a Doctor?</h2>
-<p>Period pain usually lasts up to 3 days, the NHS says, and pain beyond that pattern needs a check. Ask for an urgent GP appointment or contact NHS 111 if:</p>
+<p>Period pain usually lasts up to 3 days, the NHS says, and pain beyond that pattern needs a check. Ask for an urgent GP appointment or visit an urgent care clinic (NHS 111 in the UK) if:</p>
 <ul>
   <li>Pain is severe or worse than usual and painkillers have not helped.</li>
   <li>Periods become more painful, heavier or irregular, or there is bleeding between periods.</li>
