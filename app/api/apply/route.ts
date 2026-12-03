@@ -10,18 +10,22 @@ export async function POST(req: NextRequest) {
     const name      = fd.get("name") as string
     const email     = fd.get("email") as string
     const role      = fd.get("role") as string
-    const github    = fd.get("github") as string | null
-    const portfolio = fd.get("portfolio") as string | null
-    const message   = fd.get("message") as string | null
-    const cvFile    = fd.get("attachment") as File | null
+    const github           = fd.get("github") as string | null
+    const portfolio        = fd.get("portfolio") as string | null
+    const message          = fd.get("message") as string | null
+    const partnershipDeal  = fd.get("partnershipDeal") as string | null
+    const partnershipIdea  = fd.get("partnershipIdea") as string | null
+    const cvFile           = fd.get("attachment") as File | null
 
     const rows = [
       ["Name",      name],
       ["Email",     email],
       ["Role",      role],
-      ...(github    ? [["GitHub",    github]]    : []),
-      ...(portfolio ? [["Portfolio", portfolio]] : []),
-      ...(message   ? [["Message",   message]]   : []),
+      ...(github           ? [["GitHub",              github]]           : []),
+      ...(portfolio        ? [["Portfolio",           portfolio]]        : []),
+      ...(message          ? [["Message",             message]]          : []),
+      ...(partnershipDeal  ? [["Partnership closed",  partnershipDeal]]  : []),
+      ...(partnershipIdea  ? [["Solu partnership idea", partnershipIdea]] : []),
     ]
 
     const tableRows = rows

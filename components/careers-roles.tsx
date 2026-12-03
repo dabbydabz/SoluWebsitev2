@@ -74,6 +74,22 @@ const roles = [
       "You report directly to the Founder. There is no team to delegate to yet, which means what you build here is genuinely yours. Equity structured around growth milestones, salary when Seed closes.",
   },
   {
+    id: "partnerships",
+    title: "Partnership Manager",
+    preview:
+      "You build the partnerships that make Solu part of a woman's real life, not just her phone. Every deal you bring in should give our members something they genuinely value and move Solu forward through reach, revenue, credibility or retention.",
+    description:
+      "Solu is a women's wellness app built for the MENA market. The app went live in December 2026 and we're heading into a public launch in January. Partnerships are the next lever. You own the full cycle: spotting the opportunity, pitching it, negotiating terms, and running the partnership once it's live. You'll work closely with our Product & Growth Manager on how partner perks show up in the app, and with the Social Media Manager on how partnerships are told to our audience. This is not a role for someone who wants to hand ideas to others. You run your own pipeline.",
+    bullets: [
+      "Health and wellness professionals — nutritionists, OB-GYNs, physios, yoga instructors and coaches who add real expertise to Solu through content, Hangouts or advisory input",
+      "Brands and venue partners — femcare, skincare, activewear, nutrition, studios, cafes, clinics and gyms; member perks, co-branded moments and weekly partner Hangouts",
+      "Partnerships nobody has thought of yet — cycle-aware corporate wellness, airlines, hotels, universities, Ramadan programmes, women's sports, telcos; bring us the ideas we haven't considered",
+      "Partner operations — a clean pipeline from first contact to signed deal, one-page term sheets, and a monthly read on what each partner is delivering",
+    ],
+    closing:
+      "Part-time, 10–15 hours a week. 0.2% equity, 4-year vest with a 1-year cliff. Salary triggers at Seed close. Start date January 4, 2027. Remote — a working network in the UAE or GCC is a strong plus.",
+  },
+  {
     id: "fd",
     title: "Finance Director & Investor Relations",
     preview:
@@ -102,6 +118,8 @@ export function CareersRoles() {
   const [github, setGithub] = useState("")
   const [portfolio, setPortfolio] = useState("")
   const [message, setMessage] = useState("")
+  const [partnershipDeal, setPartnershipDeal] = useState("")
+  const [partnershipIdea, setPartnershipIdea] = useState("")
   const [cvFile, setCvFile] = useState<File | null>(null)
   const [formState, setFormState] = useState<FormState>("idle")
   const [errors, setErrors] = useState<{ name?: string; email?: string; github?: string }>({})
@@ -114,6 +132,8 @@ export function CareersRoles() {
     setGithub("")
     setPortfolio("")
     setMessage("")
+    setPartnershipDeal("")
+    setPartnershipIdea("")
     setCvFile(null)
     setErrors({})
   }
@@ -121,6 +141,7 @@ export function CareersRoles() {
   const closeModal = () => setApplyRole(null)
 
   const isFSE = applyRole === "Senior Full-Stack Engineer → Tech Lead"
+  const isPartnershipManager = applyRole === "Partnership Manager"
 
   const validate = () => {
     const e: { name?: string; email?: string; github?: string } = {}
@@ -144,6 +165,8 @@ export function CareersRoles() {
       if (isFSE && github.trim()) fd.append("github", github.trim())
       if (portfolio.trim()) fd.append("portfolio", portfolio.trim())
       if (message.trim()) fd.append("message", message.trim())
+      if (isPartnershipManager && partnershipDeal.trim()) fd.append("partnershipDeal", partnershipDeal.trim())
+      if (isPartnershipManager && partnershipIdea.trim()) fd.append("partnershipIdea", partnershipIdea.trim())
       if (cvFile) fd.append("attachment", cvFile)
       const res = await fetch("/api/apply", {
         method: "POST",
@@ -323,6 +346,39 @@ export function CareersRoles() {
                     />
                   </div>
 
+                  {isPartnershipManager ? (
+                    <>
+                      <div>
+                        <label className="block text-xs font-medium text-gray-500 mb-1.5" htmlFor="apply-deal">
+                          A partnership you&apos;ve closed <span className="text-gray-300">(optional)</span>
+                        </label>
+                        <p className="text-xs text-gray-400 mb-1.5">Tell us in plain words: who the partner was, what the deal looked like, and what it delivered for both sides.</p>
+                        <textarea
+                          id="apply-deal"
+                          rows={4}
+                          value={partnershipDeal}
+                          onChange={(e) => setPartnershipDeal(e.target.value)}
+                          placeholder="e.g. Negotiated a co-branded activation with a GCC skincare brand — they got access to our community, our members got a free product sampler. Generated 400 new signups in 2 weeks."
+                          className="w-full px-4 py-2.5 text-sm rounded-xl border border-gray-200 focus:outline-none focus:border-[#F7941D] transition-colors resize-none"
+                        />
+                      </div>
+                      <div>
+                        <label className="block text-xs font-medium text-gray-500 mb-1.5" htmlFor="apply-idea">
+                          Your out-of-the-box idea for Solu <span className="text-[#F7941D]">*</span>
+                        </label>
+                        <p className="text-xs text-gray-400 mb-1.5">One partnership nobody in MENA femtech is doing yet — under 200 words. Who the partner is, what our member gets, and what Solu gets. The idea matters more than the CV.</p>
+                        <textarea
+                          id="apply-idea"
+                          rows={5}
+                          value={partnershipIdea}
+                          onChange={(e) => setPartnershipIdea(e.target.value)}
+                          placeholder="e.g. Partner with Emirates airline's loyalty programme — Solu members earn Skywards miles for hitting cycle-synced wellness goals. Emirates gets data on a high-value female demographic. Members get a tangible reward that fits their lifestyle..."
+                          className="w-full px-4 py-2.5 text-sm rounded-xl border border-gray-200 focus:outline-none focus:border-[#F7941D] transition-colors resize-none"
+                        />
+                        <p className="text-xs text-gray-400 mt-1 text-right">{partnershipIdea.trim().split(/\s+/).filter(Boolean).length} / 200 words</p>
+                      </div>
+                    </>
+                  ) : (
                   <div>
                     <label className="block text-xs font-medium text-gray-500 mb-1.5" htmlFor="apply-message">Tell us about yourself <span className="text-gray-300">(optional)</span></label>
                     <textarea
@@ -334,6 +390,7 @@ export function CareersRoles() {
                       className="w-full px-4 py-2.5 text-sm rounded-xl border border-gray-200 focus:outline-none focus:border-[#F7941D] transition-colors resize-none"
                     />
                   </div>
+                  )}
 
                   <div>
                     <label className="block text-xs font-medium text-gray-500 mb-1.5">CV / Resume <span className="text-gray-300">(optional)</span></label>
