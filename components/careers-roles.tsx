@@ -250,7 +250,7 @@ export function CareersRoles() {
           className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm"
           onClick={(e) => { if (e.target === e.currentTarget) closeModal() }}
         >
-          <div className="bg-white rounded-[28px] w-full max-w-md shadow-2xl p-7 relative">
+          <div className="bg-white rounded-[28px] w-full max-w-md shadow-2xl p-7 relative max-h-[90vh] overflow-y-auto">
             {/* Close */}
             <button
               onClick={closeModal}
