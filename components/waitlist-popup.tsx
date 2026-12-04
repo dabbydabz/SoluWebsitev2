@@ -1,32 +1,34 @@
 "use client"
 import { useEffect, useState } from "react"
 
-const STORAGE_KEY  = "solu_waitlist_dismissed"
-const COUNT_KEY    = "solu_waitlist_count"
+const STORAGE_KEY   = "solu_waitlist_dismissed"
+const COUNT_KEY     = "solu_waitlist_count"
 const SHOW_DELAY_MS = 3000
-const LAUNCH_DATE  = new Date("2026-12-03T00:00:00+04:00")
-const START_COUNT  = 99
-const MAX_COUNT    = 300
+const START_COUNT   = 99
+const MAX_COUNT     = 300
 
-function useCountdown() {
-  const [t, setT] = useState({ days: 0, hours: 0, minutes: 0, seconds: 0 })
-  useEffect(() => {
-    function calc() {
-      const diff = LAUNCH_DATE.getTime() - Date.now()
-      if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 }
-      return {
-        days:    Math.floor(diff / 86400000),
-        hours:   Math.floor((diff % 86400000) / 3600000),
-        minutes: Math.floor((diff % 3600000)  / 60000),
-        seconds: Math.floor((diff % 60000)    / 1000),
-      }
-    }
-    setT(calc())
-    const id = setInterval(() => setT(calc()), 1000)
-    return () => clearInterval(id)
-  }, [])
-  return t
-}
+const CONFETTI_PARTICLES = [
+  { emoji: "🎉", left: "4%",  top: "15%", delay: "0s",    dur: "2.4s", dir: "up"   },
+  { emoji: "✨", left: "12%", top: "70%", delay: "0.1s",  dur: "2.1s", dir: "down" },
+  { emoji: "🌸", left: "22%", top: "10%", delay: "0.2s",  dur: "2.6s", dir: "up"   },
+  { emoji: "💜", left: "33%", top: "80%", delay: "0.05s", dur: "2.2s", dir: "down" },
+  { emoji: "🧡", left: "44%", top: "8%",  delay: "0.3s",  dur: "2.5s", dir: "up"   },
+  { emoji: "🎊", left: "55%", top: "75%", delay: "0.15s", dur: "2.0s", dir: "down" },
+  { emoji: "💫", left: "64%", top: "12%", delay: "0.4s",  dur: "2.7s", dir: "up"   },
+  { emoji: "✨", left: "74%", top: "65%", delay: "0.1s",  dur: "2.3s", dir: "down" },
+  { emoji: "🎉", left: "83%", top: "20%", delay: "0.25s", dur: "2.4s", dir: "up"   },
+  { emoji: "🌸", left: "91%", top: "55%", delay: "0.35s", dur: "2.1s", dir: "down" },
+  { emoji: "💜", left: "8%",  top: "45%", delay: "0.5s",  dur: "2.8s", dir: "up"   },
+  { emoji: "🧡", left: "50%", top: "88%", delay: "0.2s",  dur: "2.2s", dir: "down" },
+  { emoji: "💫", left: "78%", top: "40%", delay: "0.45s", dur: "2.5s", dir: "up"   },
+  { emoji: "🎊", left: "28%", top: "90%", delay: "0.6s",  dur: "2.0s", dir: "down" },
+  { emoji: "✨", left: "68%", top: "5%",  delay: "0.3s",  dur: "2.3s", dir: "up"   },
+  { emoji: "🎉", left: "38%", top: "50%", delay: "0.1s",  dur: "2.6s", dir: "down" },
+  { emoji: "🌸", left: "58%", top: "30%", delay: "0.4s",  dur: "2.2s", dir: "up"   },
+  { emoji: "💜", left: "88%", top: "85%", delay: "0.15s", dur: "2.4s", dir: "down" },
+  { emoji: "🧡", left: "18%", top: "35%", delay: "0.55s", dur: "2.1s", dir: "up"   },
+  { emoji: "🎊", left: "96%", top: "25%", delay: "0.2s",  dur: "2.7s", dir: "up"   },
+]
 
 function readCount(): number {
   try { const v = localStorage.getItem(COUNT_KEY); return v ? parseInt(v, 10) : START_COUNT } catch { return START_COUNT }
@@ -40,25 +42,38 @@ function bumpCount(): number {
 }
 
 export function WaitlistPopup() {
-  const [visible, setVisible]         = useState(false)
-  const [fieldsOpen, setFieldsOpen]   = useState(false)
-  const [name, setName]               = useState("")
-  const [email, setEmail]             = useState("")
-  const [countryCode, setCountryCode] = useState("+971")
-  const [phone, setPhone]             = useState("")
-  const [state, setState]             = useState<"idle" | "loading" | "success" | "error">("idle")
-  const [count, setCount]             = useState(START_COUNT)
-  const { days, hours, minutes, seconds } = useCountdown()
+  const [visible, setVisible]           = useState(false)
+  const [showLive, setShowLive]         = useState(false)
+  const [showConfetti, setShowConfetti] = useState(false)
+  const [fieldsOpen, setFieldsOpen]     = useState(false)
+  const [name, setName]                 = useState("")
+  const [email, setEmail]               = useState("")
+  const [countryCode, setCountryCode]   = useState("+971")
+  const [phone, setPhone]               = useState("")
+  const [state, setState]               = useState<"idle" | "loading" | "success" | "error">("idle")
+  const [count, setCount]               = useState(START_COUNT)
 
   useEffect(() => {
     setCount(readCount())
     try { if (localStorage.getItem(STORAGE_KEY)) return } catch {}
-    const t = setTimeout(() => setVisible(true), SHOW_DELAY_MS)
+    const t = setTimeout(() => {
+      setVisible(true)
+      setShowLive(true)
+      setShowConfetti(true)
+      setTimeout(() => setShowConfetti(false), 3000)
+      setTimeout(() => setShowLive(false), 3500)
+    }, SHOW_DELAY_MS)
     return () => clearTimeout(t)
   }, [])
 
   useEffect(() => {
-    function handleOpen() { setVisible(true) }
+    function handleOpen() {
+      setVisible(true)
+      setShowLive(true)
+      setShowConfetti(true)
+      setTimeout(() => setShowConfetti(false), 3000)
+      setTimeout(() => setShowLive(false), 3500)
+    }
     window.addEventListener("solu:open-waitlist", handleOpen)
     return () => window.removeEventListener("solu:open-waitlist", handleOpen)
   }, [])
@@ -111,6 +126,44 @@ export function WaitlistPopup() {
       aria-modal="true"
       aria-label="Join the Solu waitlist"
     >
+      <style dangerouslySetInnerHTML={{ __html: `
+        @keyframes floatUp {
+          0%   { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+          100% { transform: translateY(-180px) scale(0.4) rotate(20deg); opacity: 0; }
+        }
+        @keyframes floatDown {
+          0%   { transform: translateY(0) scale(1) rotate(0deg); opacity: 1; }
+          100% { transform: translateY(180px) scale(0.4) rotate(-20deg); opacity: 0; }
+        }
+        @keyframes fadeSlideIn {
+          0%   { transform: translateY(16px); opacity: 0; }
+          100% { transform: translateY(0);    opacity: 1; }
+        }
+      `}} />
+
+      {/* Confetti overlay */}
+      {showConfetti && (
+        <div className="fixed inset-0 z-[210] pointer-events-none overflow-hidden">
+          {CONFETTI_PARTICLES.map((p, i) => (
+            <span
+              key={i}
+              className="absolute text-3xl sm:text-4xl"
+              style={{
+                left: p.left,
+                top: p.top,
+                animationName: p.dir === "up" ? "floatUp" : "floatDown",
+                animationDuration: p.dur,
+                animationDelay: p.delay,
+                animationTimingFunction: "ease-out",
+                animationFillMode: "both",
+              }}
+            >
+              {p.emoji}
+            </span>
+          ))}
+        </div>
+      )}
+
       {/* Gradient blobs — matching Solu+ card */}
       <div className="absolute w-[600px] h-[500px] rounded-full bg-[#F4A88A] blur-[100px] -top-[200px] -left-[100px] opacity-60 pointer-events-none" />
       <div className="absolute w-[500px] h-[500px] rounded-full bg-[#B48AE8] blur-[100px] -top-[150px] -right-[50px] opacity-50 pointer-events-none" />
@@ -163,27 +216,17 @@ export function WaitlistPopup() {
               300 founding members only.
             </p>
 
-            {/* Countdown */}
-            <div className="flex items-start gap-2 sm:gap-5 mb-6">
-              {[
-                { value: days,    label: "DAYS"  },
-                { value: hours,   label: "HOURS" },
-                { value: minutes, label: "MIN"   },
-                { value: seconds, label: "SEC"   },
-              ].map((unit, i) => (
-                <div key={unit.label} className="flex items-start gap-2 sm:gap-5">
-                  <div className="flex flex-col items-center">
-                    <span className="text-[40px] sm:text-7xl font-bold tracking-tight text-gray-900 tabular-nums leading-none">
-                      {String(unit.value).padStart(2, "0")}
-                    </span>
-                    <span className="text-[9px] sm:text-xs font-semibold tracking-widest text-[#55555A] mt-2">{unit.label}</span>
-                  </div>
-                  {i < 3 && (
-                    <span className="text-[28px] sm:text-6xl font-bold text-[#B48AE8]/60 leading-none mt-1">:</span>
-                  )}
-                </div>
-              ))}
-            </div>
+            {/* Live announcement — fades out after 3.5 s */}
+            {showLive && (
+              <div className="mb-6" style={{ animation: "fadeSlideIn 0.6s ease-out forwards" }}>
+                <p className="text-2xl sm:text-3xl font-black text-gray-900 leading-tight">
+                  First Circle Access is Live 🎉
+                </p>
+                <p className="text-sm sm:text-base text-gray-500 mt-2">
+                  Join the private group of women with first access to Solu.
+                </p>
+              </div>
+            )}
 
             {/* Form card */}
             <div className="w-full max-w-sm bg-white/80 border border-gray-200/80 rounded-2xl px-5 py-5 shadow-lg backdrop-blur-md">

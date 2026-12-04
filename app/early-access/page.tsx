@@ -42,7 +42,7 @@ const CONFETTI_PARTICLES = [
 ]
 
 export default function EarlyAccessPage() {
-  const [celebPhase, setCelebPhase]   = useState<"counting" | "live">("counting")
+  const [celebPhase, setCelebPhase]   = useState<"counting" | "live" | "done">("counting")
   const [countdownNum, setCountdownNum] = useState(3)
   const [showConfetti, setShowConfetti] = useState(false)
   const [fieldsOpen, setFieldsOpen]   = useState(false)
@@ -62,6 +62,7 @@ export default function EarlyAccessPage() {
       setCelebPhase("live")
       setShowConfetti(true)
       setTimeout(() => setShowConfetti(false), 3000)
+      setTimeout(() => setCelebPhase("done"), 3500)
     }, 3000)
     return () => { clearTimeout(t1); clearTimeout(t2); clearTimeout(t3) }
   }, [])
@@ -112,6 +113,10 @@ export default function EarlyAccessPage() {
         @keyframes fadeSlideIn {
           0%   { transform: translateY(16px); opacity: 0; }
           100% { transform: translateY(0);    opacity: 1; }
+        }
+        @keyframes fadeOut {
+          0%   { opacity: 1; }
+          100% { opacity: 0; }
         }
       `}} />
 
@@ -176,9 +181,9 @@ export default function EarlyAccessPage() {
               300 founding members only.
             </p>
 
-            {/* Countdown → Live transition */}
+            {/* Countdown → Live → Done transition */}
             <div className="mb-8 h-20 flex items-center justify-center">
-              {celebPhase === "counting" ? (
+              {celebPhase === "counting" && (
                 <span
                   key={countdownNum}
                   className="text-8xl sm:text-9xl font-black text-gray-900 tabular-nums"
@@ -186,7 +191,8 @@ export default function EarlyAccessPage() {
                 >
                   {countdownNum}
                 </span>
-              ) : (
+              )}
+              {celebPhase === "live" && (
                 <div style={{ animation: "fadeSlideIn 0.6s ease-out forwards" }}>
                   <p className="text-2xl sm:text-3xl font-black text-gray-900 leading-tight">
                     First Circle Access is Live 🎉
