@@ -12,12 +12,12 @@ import {
 } from "@/lib/help-articles"
 
 export const metadata: Metadata = {
-  title: "Help Centre | Solu",
+  title: "Help Centre: Using the Solu App | Solu",
   description: "Find answers to your questions about Solu: cycle tracking, phases, subscriptions, privacy, and more.",
   alternates: { canonical: "https://www.solu.ae/help" },
   openGraph: {
-    title: "Help Centre | Solu",
-    description: "Find answers to your questions about Solu.",
+    title: "Help Centre: Using the Solu App | Solu",
+    description: "Find answers to your questions about Solu: cycle tracking, phases, subscriptions, privacy, and more.",
     url: "https://www.solu.ae/help",
   },
 }
