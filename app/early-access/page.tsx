@@ -197,9 +197,6 @@ export default function EarlyAccessPage() {
                   <p className="text-2xl sm:text-3xl font-black text-gray-900 leading-tight">
                     First Circle Access is Live 🎉
                   </p>
-                  <p className="text-sm sm:text-base text-gray-500 mt-2">
-                    Join the private group of women with first access to Solu.
-                  </p>
                 </div>
               )}
             </div>
