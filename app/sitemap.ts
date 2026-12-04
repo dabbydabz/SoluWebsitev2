@@ -46,6 +46,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.8,
     },
     {
+      url: "https://www.solu.ae/early-access",
+      lastModified: new Date("2026-12-04"),
+      changeFrequency: "monthly",
+      priority: 0.6,
+    },
+    {
       url: "https://www.solu.ae/our-story",
       lastModified: new Date("2026-10-10"),
       changeFrequency: "monthly",
