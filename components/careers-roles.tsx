@@ -4,7 +4,6 @@ import { useState } from "react"
 const roles = [
   {
     id: "pm",
-    hidden: true,
     title: "Product Manager",
     preview:
       "Solu is building the first wellness app designed around how women actually live, not a generic tracker, but something that understands the rhythm of a woman's cycle and makes her daily life better because of it.",
