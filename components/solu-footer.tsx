@@ -30,6 +30,7 @@ export function SoluFooter() {
               { label: "For You", href: "/#for-you" },
               { label: "Privacy", href: "/privacy" },
               { label: "Terms", href: "/terms" },
+              { label: "Delete Account", href: "/delete-account" },
               { label: "Contact", href: "/contact" },
               // Seasonal: drops out on the first deploy after the Dubai Fitness Challenge ends (Nov 29, 2026)
               ...(new Date() < new Date("2026-11-30T00:00:00+04:00")

@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9PCG7XM6T5.com.solu.solumobile"],
+        "components": [{ "/": "/app/*", "comment": "Links that open the Solu app" }]
+      }
+    ]
+  }
+}

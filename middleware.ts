@@ -13,7 +13,8 @@ export function middleware(request: NextRequest) {
     pathname.startsWith("/icon") ||
     pathname.startsWith("/apple-icon") ||
     pathname.startsWith("/images") ||
-    pathname.startsWith("/public")
+    pathname.startsWith("/public") ||
+    pathname.startsWith("/.well-known")
   ) {
     return NextResponse.next()
   }
