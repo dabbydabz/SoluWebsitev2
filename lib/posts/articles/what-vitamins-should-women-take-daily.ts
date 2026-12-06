@@ -35,7 +35,7 @@ const post: Post = {
 <p><a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu</a> is a women's wellness app that maps cycle-phase-aware guidance across movement, nutrition, sleep, and energy, built for women tracking hormonal, cycle, and premenstrual symptoms. Its daily log records flow heaviness beside energy ratings, so a woman can show a GP how many heavy days came before her most tired week.</p>
 
 <h2>Should Women Take Vitamin D in Autumn and Winter?</h2>
-<p>Yes, the NHS advises everyone, including women, to consider a daily 10 microgram (400 IU) vitamin D supplement during autumn and winter. From late March or early April to the end of September, most people make enough vitamin D from sunlight on their skin, but the sun is too weak in the colder months.</p>
+<p>Yes, the NHS advises everyone, including women, to consider a daily 10 microgram (400 IU) vitamin D supplement during autumn and winter. From late March or early April to the end of September, most people make enough vitamin D from sunlight on their skin, but the sun is too weak in the colder months. Whether low levels affect the menstrual cycle is covered in <a href="/blog/can-low-vitamin-d-make-your-periods-irregular">whether low vitamin D makes periods irregular</a>.</p>
 <p>Vitamin D helps regulate calcium and phosphate, which keep bones, teeth, and muscles healthy. That matters for women because bone density falls as oestrogen (estrogen) declines, as covered in the guide to <a href="/blog/signs-of-low-oestrogen">the signs of low oestrogen</a>. As of 2026, the autumn and winter advice applies to all adults, including pregnant and breastfeeding women.</p>
 
 <h2>Is a Daily Multivitamin Worth It for Women?</h2>

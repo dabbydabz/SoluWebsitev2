@@ -42,7 +42,7 @@ const post: Post = {
 
 <h2>When Is Period Pain a Reason to See a Doctor?</h2>
 <p>Ask for an urgent GP appointment, or contact NHS 111, if period pain is severe or worse than usual and painkillers have not helped, as the <a href="https://www.nhs.uk/conditions/period-pain/" target="_blank" rel="noopener noreferrer">NHS</a> advises. Call 999 or go to A&amp;E for pelvic pain that is severe and getting worse, or comes with fainting, shoulder-tip pain or heavy bleeding, as listed on the <a href="https://www.nhs.uk/conditions/pelvic-pain/" target="_blank" rel="noopener noreferrer">NHS pelvic pain page</a>.</p>
-<p>Book a routine GP visit if periods become more painful, heavier or irregular, if pain stops usual daily activities, or if there is pain during sex or bleeding between periods. These can point to endometriosis, adenomyosis or fibroids, which the NHS lists as causes of painful periods. A link between endometriosis and headaches is covered in <a href="/blog/is-endometriosis-linked-to-migraines">whether endometriosis is linked to migraines</a>.</p>
+<p>Book a routine GP visit if periods become more painful, heavier or irregular, if pain stops usual daily activities, or if there is pain during sex or bleeding between periods. These can point to endometriosis, adenomyosis or fibroids, which the NHS lists as causes of painful periods. The symptoms that set the first of these apart are covered in <a href="/blog/early-signs-of-endometriosis">the early signs of endometriosis</a>. A link between endometriosis and headaches is covered in <a href="/blog/is-endometriosis-linked-to-migraines">whether endometriosis is linked to migraines</a>.</p>
 
 <h2>Key Takeaways</h2>
 <ul>

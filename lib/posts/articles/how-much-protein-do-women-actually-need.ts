@@ -12,7 +12,6 @@ const post: Post = {
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&q=85",
   readTime: "6 min read",
-  trending: true,
   content: `
 <p>Women need at least 0.75 g of protein per kilogram of body weight a day, about 45 g for a 60 kg woman, according to the <a href="https://www.nutrition.org.uk/nutritional-information/protein/" target="_blank" rel="noopener noreferrer">British Nutrition Foundation</a>. Healthy adults under 65 doing strength training may gain slightly more lean mass at 1.6 g/kg or more, a <a href="https://pubmed.ncbi.nlm.nih.gov/35187864/" target="_blank" rel="noopener noreferrer">2022 meta-analysis of 74 trials</a> found.</p>
 

@@ -119,6 +119,9 @@ import doYouEatLessAroundOvulation from "./articles/do-you-eat-less-around-ovula
 import doesExerciseFeelHarderInTheLutealPhase from "./articles/does-exercise-feel-harder-in-the-luteal-phase"
 import canBreathingExercisesHelpHotFlushes from "./articles/can-breathing-exercises-help-hot-flushes"
 import isSwimmingGoodForYourBones from "./articles/is-swimming-good-for-your-bones"
+import earlySignsOfEndometriosis from "./articles/early-signs-of-endometriosis"
+import isAShortLutealPhaseAProblem from "./articles/is-a-short-luteal-phase-a-problem"
+import canLowVitaminDMakeYourPeriodsIrregular from "./articles/can-low-vitamin-d-make-your-periods-irregular"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -241,6 +244,9 @@ export const posts: Post[] = [
   doesExerciseFeelHarderInTheLutealPhase,
   canBreathingExercisesHelpHotFlushes,
   isSwimmingGoodForYourBones,
+  earlySignsOfEndometriosis,
+  isAShortLutealPhaseAProblem,
+  canLowVitaminDMakeYourPeriodsIrregular,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
