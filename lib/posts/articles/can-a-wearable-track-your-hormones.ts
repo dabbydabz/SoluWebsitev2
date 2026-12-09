@@ -24,7 +24,7 @@ const post: Post = {
 <ul>
   <li><strong>Skin temperature:</strong> Rises by 0.2 to 0.5 degrees Celsius after ovulation due to progesterone. This is the most reliable hormonal signal available to wearables and was the basis for traditional basal body temperature tracking.</li>
   <li><strong>Heart rate variability (HRV):</strong> Tends to be higher in the follicular phase (when oestrogen dominates) and lower in the luteal phase (when progesterone rises). Changes are subtle and vary significantly between individuals.</li>
-  <li><strong>Resting heart rate:</strong> Slightly elevated in the luteal phase, though the difference is small (typically 1 to 3 beats per minute).</li>
+  <li><strong>Resting heart rate:</strong> <a href="/blog/why-is-my-resting-heart-rate-higher-before-my-period">Slightly elevated in the luteal phase</a>, though the difference is small (typically 1 to 3 beats per minute).</li>
   <li><strong>Sleep architecture:</strong> REM sleep and sleep quality are affected by progesterone and body temperature, both of which wearables can track.</li>
 </ul>
 <p>What they cannot directly measure: blood oestrogen, blood progesterone, LH (the ovulation trigger), FSH, cortisol, or testosterone. If you want those numbers, you need a blood or urine test.</p>
