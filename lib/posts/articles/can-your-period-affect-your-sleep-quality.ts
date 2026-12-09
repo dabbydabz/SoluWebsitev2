@@ -25,7 +25,7 @@ const post: Post = {
 <p>There is also a link between late-luteal progesterone withdrawal and increased activity in the amygdala, the brain region associated with anxiety and emotional reactivity. Women are more likely to experience racing thoughts, heightened sensitivity, and restlessness in the days before their period, all of which compound sleep difficulties. Researchers describe this as part of the broader premenstrual syndrome (PMS) picture rather than a separate issue.</p>
 
 <h2>Which Phase of Your Cycle Has the Best Sleep?</h2>
-<p>Most women sleep best in the follicular phase, the week or two after their period ends. During this window, oestrogen rises steadily, core body temperature is lower, and progesterone is not yet high enough to cause the temperature fluctuations that interfere with sleep in the luteal phase.</p>
+<p>Most women sleep best in the follicular phase, the week or two after their period ends. During this window, oestrogen rises steadily, core body temperature is lower, and progesterone is not yet high enough to cause the temperature fluctuations that interfere with sleep in the luteal phase. What wearable studies have measured in this window is set out in <a href="/blog/do-you-sleep-better-in-the-follicular-phase">whether sleep is better in the follicular phase</a>.</p>
 <p>Sleep quality also tends to be good in the early luteal phase, before progesterone peaks. It is specifically the late luteal phase, roughly the five to seven days before menstruation, that produces the most consistent sleep complaints.</p>
 
 <h2>Does Poor Cycle Sleep Affect the Rest of Your Month?</h2>

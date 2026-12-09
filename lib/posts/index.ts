@@ -122,6 +122,7 @@ import isSwimmingGoodForYourBones from "./articles/is-swimming-good-for-your-bon
 import earlySignsOfEndometriosis from "./articles/early-signs-of-endometriosis"
 import isAShortLutealPhaseAProblem from "./articles/is-a-short-luteal-phase-a-problem"
 import canLowVitaminDMakeYourPeriodsIrregular from "./articles/can-low-vitamin-d-make-your-periods-irregular"
+import doYouSleepBetterInTheFollicularPhase from "./articles/do-you-sleep-better-in-the-follicular-phase"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -247,6 +248,7 @@ export const posts: Post[] = [
   earlySignsOfEndometriosis,
   isAShortLutealPhaseAProblem,
   canLowVitaminDMakeYourPeriodsIrregular,
+  doYouSleepBetterInTheFollicularPhase,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
