@@ -126,6 +126,7 @@ import doYouSleepBetterInTheFollicularPhase from "./articles/do-you-sleep-better
 import whyDoesMyLowerBackHurtOnMyPeriod from "./articles/why-does-my-lower-back-hurt-on-my-period"
 import isItNormalToFeelMoreConfidentAroundOvulation from "./articles/is-it-normal-to-feel-more-confident-around-ovulation"
 import whyIsMyRestingHeartRateHigherBeforeMyPeriod from "./articles/why-is-my-resting-heart-rate-higher-before-my-period"
+import canMeditationHelpWithPms from "./articles/can-meditation-help-with-pms"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -255,6 +256,7 @@ export const posts: Post[] = [
   whyDoesMyLowerBackHurtOnMyPeriod,
   isItNormalToFeelMoreConfidentAroundOvulation,
   whyIsMyRestingHeartRateHigherBeforeMyPeriod,
+  canMeditationHelpWithPms,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
