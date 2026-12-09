@@ -123,6 +123,7 @@ import earlySignsOfEndometriosis from "./articles/early-signs-of-endometriosis"
 import isAShortLutealPhaseAProblem from "./articles/is-a-short-luteal-phase-a-problem"
 import canLowVitaminDMakeYourPeriodsIrregular from "./articles/can-low-vitamin-d-make-your-periods-irregular"
 import doYouSleepBetterInTheFollicularPhase from "./articles/do-you-sleep-better-in-the-follicular-phase"
+import whyDoesMyLowerBackHurtOnMyPeriod from "./articles/why-does-my-lower-back-hurt-on-my-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -249,6 +250,7 @@ export const posts: Post[] = [
   isAShortLutealPhaseAProblem,
   canLowVitaminDMakeYourPeriodsIrregular,
   doYouSleepBetterInTheFollicularPhase,
+  whyDoesMyLowerBackHurtOnMyPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
