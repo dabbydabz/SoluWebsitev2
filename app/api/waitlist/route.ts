@@ -100,7 +100,8 @@ function welcomeEmailHtml(name: string): string {
 
 export async function POST(req: NextRequest) {
   try {
-    const { name, email, whatsapp } = await req.json()
+    const { name, email, whatsapp, whatsappOptIn } = await req.json()
+    const optedIn = whatsappOptIn === true
     if (!email || typeof email !== "string") {
       return NextResponse.json({ success: false }, { status: 400 })
     }
@@ -121,6 +122,7 @@ export async function POST(req: NextRequest) {
       { type: "mrkdwn", text: `*Name*\n${name || "_Not provided_"}` },
       { type: "mrkdwn", text: `*Email*\n${email}` },
       { type: "mrkdwn", text: `*WhatsApp*\n${whatsapp || "_Not provided_"}` },
+      { type: "mrkdwn", text: `*WhatsApp opt-in*\n${optedIn ? "Yes" : "No"}` },
       { type: "mrkdwn", text: `*Signed up*\n${timestamp}` },
     ]
 
@@ -163,7 +165,7 @@ export async function POST(req: NextRequest) {
           ? fetch(sheetsWebhook, {
               method: "POST",
               headers: { "Content-Type": "application/json" },
-              body: JSON.stringify({ name: trimmedName, email: trimmedEmail, whatsapp }),
+              body: JSON.stringify({ name: trimmedName, email: trimmedEmail, whatsapp, whatsappOptIn: optedIn }),
             })
           : Promise.resolve(),
         resend.emails.send({

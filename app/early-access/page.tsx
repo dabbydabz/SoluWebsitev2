@@ -50,6 +50,7 @@ export default function EarlyAccessPage() {
   const [email, setEmail]             = useState("")
   const [countryCode, setCountryCode] = useState("+971")
   const [phone, setPhone]             = useState("")
+  const [whatsappOptIn, setWhatsappOptIn] = useState(false)
   const [state, setState]             = useState<"idle" | "loading" | "success" | "error">("idle")
   const [count, setCount]             = useState(START_COUNT)
 
@@ -76,7 +77,7 @@ export default function EarlyAccessPage() {
       const res = await fetch("/api/waitlist", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ name: name.trim(), email: email.trim(), whatsapp }),
+        body: JSON.stringify({ name: name.trim(), email: email.trim(), whatsapp, whatsappOptIn }),
       })
       if (res.ok) {
         setCount(bumpCount())
@@ -263,6 +264,15 @@ export default function EarlyAccessPage() {
                       className="flex-1 px-3 py-3 text-sm text-gray-800 placeholder-gray-400 focus:outline-none bg-white"
                     />
                   </div>
+                  <label className="flex items-start gap-2 px-1 text-left cursor-pointer">
+                    <input
+                      type="checkbox"
+                      checked={whatsappOptIn}
+                      onChange={(e) => setWhatsappOptIn(e.target.checked)}
+                      className="mt-0.5 h-4 w-4 shrink-0 rounded border-gray-300 accent-[#F7941D] cursor-pointer"
+                    />
+                    <span className="text-xs text-gray-500">Send me Solu early access updates on WhatsApp</span>
+                  </label>
                   <p className="text-xs text-gray-400 text-left px-1">We&apos;ll never sell your information.</p>
                 </div>
 
