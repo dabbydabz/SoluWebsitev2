@@ -2,8 +2,6 @@ import { after } from "next/server"
 import { NextRequest, NextResponse } from "next/server"
 import { Resend } from "resend"
 
-const resend = new Resend(process.env.RESEND_API_KEY)
-
 function welcomeEmailHtml(name: string): string {
   const firstName = name?.split(" ")[0] || "there"
   return `<!DOCTYPE html>
@@ -160,6 +158,8 @@ export async function POST(req: NextRequest) {
 
     // Run after response is sent — keeps serverless function alive for async work
     after(async () => {
+      // Create the Resend client here, not at module load, so builds without the key (previews) don't fail
+      const resend = process.env.RESEND_API_KEY ? new Resend(process.env.RESEND_API_KEY) : null
       await Promise.allSettled([
         sheetsWebhook
           ? fetch(sheetsWebhook, {
@@ -168,13 +168,15 @@ export async function POST(req: NextRequest) {
               body: JSON.stringify({ name: trimmedName, email: trimmedEmail, whatsapp, whatsappOptIn: optedIn }),
             })
           : Promise.resolve(),
-        resend.emails.send({
-          from: "Solu <hello@solu.ae>",
-          to: trimmedEmail,
-          subject: "You're in. Here's what happens next.",
-          html: welcomeEmailHtml(firstName),
-        }),
-        process.env.RESEND_AUDIENCE_ID
+        resend
+          ? resend.emails.send({
+              from: "Solu <hello@solu.ae>",
+              to: trimmedEmail,
+              subject: "You're in. Here's what happens next.",
+              html: welcomeEmailHtml(firstName),
+            })
+          : Promise.resolve(),
+        resend && process.env.RESEND_AUDIENCE_ID
           ? resend.contacts.create({
               email: trimmedEmail,
               firstName: trimmedName?.split(" ")[0] || undefined,
