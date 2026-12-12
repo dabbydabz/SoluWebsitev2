@@ -2,6 +2,7 @@ import { notFound } from "next/navigation"
 import Image from "next/image"
 import Link from "next/link"
 import { posts, getPostBySlug, EDITORIAL_REVIEW_PROCESS } from "@/lib/posts"
+import { getRelatedPosts } from "@/lib/related-posts"
 import { getRevisionDate } from "@/lib/post-revisions"
 import { toISODateUTC as toISODate } from "@/lib/dates"
 import { getArticleEntities } from "@/lib/entities"
@@ -82,7 +83,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const post = getPostBySlug(slug)
   if (!post) notFound()
 
-  const related = posts.filter((p) => p.slug !== post.slug).slice(0, 2)
+  const related = getRelatedPosts(post, posts)
 
   const postUrl = `https://www.solu.ae/blog/${post.slug}`
   const revisionDate = getRevisionDate(post.slug)
