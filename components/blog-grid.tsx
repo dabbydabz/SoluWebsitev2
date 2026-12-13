@@ -1,5 +1,5 @@
 "use client"
-import { useState, useMemo } from "react"
+import { useState, useMemo, useRef } from "react"
 import Image from "next/image"
 import Link from "next/link"
 import type { Post } from "@/lib/posts"
@@ -25,14 +25,28 @@ const ClearIcon = () => (
   </svg>
 )
 
+type PostCard = Pick<Post, "slug" | "title" | "excerpt" | "date" | "category" | "image" | "readTime">
+
 interface Props {
-  posts: Post[]
+  posts: PostCard[]
   categories: string[]
 }
 
 export function BlogGrid({ posts, categories }: Props) {
   const [query, setQuery] = useState("")
   const [activeCategory, setActiveCategory] = useState<string | null>(null)
+  // Article text for full-text search, loaded the first time the box is used.
+  const [bodies, setBodies] = useState<Record<string, string>>({})
+  const requested = useRef(false)
+
+  function loadBodies() {
+    if (requested.current) return
+    requested.current = true
+    fetch("/api/blog-search")
+      .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
+      .then(setBodies)
+      .catch(() => { requested.current = false }) // titles and excerpts still match; retry on next use
+  }
 
   const filtered = useMemo(() => {
     const q = query.toLowerCase().trim()
@@ -42,11 +56,11 @@ export function BlogGrid({ posts, categories }: Props) {
         ? p.title.toLowerCase().includes(q) ||
           p.excerpt.toLowerCase().includes(q) ||
           p.category.toLowerCase().includes(q) ||
-          p.content.toLowerCase().includes(q)
+          (bodies[p.slug] ?? "").includes(q)
         : true
       return matchesCategory && matchesQuery
     })
-  }, [posts, query, activeCategory])
+  }, [posts, query, activeCategory, bodies])
 
   return (
     <div className="space-y-8">
@@ -59,7 +73,8 @@ export function BlogGrid({ posts, categories }: Props) {
         <input
           type="text"
           value={query}
-          onChange={(e) => setQuery(e.target.value)}
+          onFocus={loadBodies}
+          onChange={(e) => { loadBodies(); setQuery(e.target.value) }}
           placeholder="Search articles..."
           className="w-full bg-white border border-gray-200 rounded-2xl pl-11 pr-10 py-3.5 text-gray-900 text-sm placeholder:text-gray-400 focus:outline-none focus:border-[#F7941D] focus:ring-2 focus:ring-[#F7941D]/10 transition-all shadow-sm"
         />

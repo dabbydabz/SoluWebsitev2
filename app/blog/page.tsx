@@ -42,6 +42,11 @@ export default function BlogPage() {
   const sortedPosts = [...posts].sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
   const categories = Array.from(new Set(sortedPosts.map((p) => p.category)))
   const trendingPost = getTrendingPost()
+  // Only the fields the cards show: passing whole posts would serialise every
+  // article body into this page's HTML.
+  const cards = sortedPosts.map(({ slug, title, excerpt, date, category, image, readTime }) => ({
+    slug, title, excerpt, date, category, image, readTime,
+  }))
 
   const collectionSchema = {
     "@context": "https://schema.org",
@@ -140,7 +145,7 @@ export default function BlogPage() {
 
         {/* Search + grid */}
         <section className="px-6 lg:px-12 max-w-7xl mx-auto pb-24">
-          <BlogGrid posts={sortedPosts} categories={categories} />
+          <BlogGrid posts={cards} categories={categories} />
         </section>
 
       </main>
