@@ -47,7 +47,7 @@ function welcomeEmailHtml(name: string): string {
               You just locked in one of the first 300 founding member spots. That means <strong style="color:#111111;">AED 149.99/year, locked in forever</strong>, even as the price goes up.
             </p>
             <p style="margin:0 0 28px;font-size:15px;line-height:1.7;color:#555555;">
-              The app launches <strong style="color:#111111;">3 December</strong>. Watch your inbox. Founding members get in before anyone else.
+              Solu opens to everyone in <strong style="color:#111111;">January</strong>. Watch your inbox, because First Circle members get in first.
             </p>
 
             <!-- CTA button -->
