@@ -8,6 +8,7 @@ import { getArticleEntities } from "@/lib/entities"
 import { SoluHeader } from "@/components/solu-header"
 import { JsonLd } from "@/components/json-ld"
 import { SoluFooter } from "@/components/solu-footer"
+import { BlogWaitlistBanner, BlogWaitlistButton } from "@/components/blog-waitlist-cta"
 
 function formatLongDate(isoDate: string): string {
   const d = new Date(isoDate)
@@ -167,6 +168,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
 
         {/* Article body */}
         <article className="max-w-3xl mx-auto px-6 py-12 sm:py-16">
+          <BlogWaitlistBanner />
           <p className="text-gray-400 text-xs font-medium mb-6">
             {reviewStatement}
             {revisionDate && <> · Last updated {formatLongDate(revisionDate)}</>}
@@ -187,12 +189,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           <div className="mt-16 bg-gradient-to-br from-[#FBF8F4] to-white border border-orange-100 rounded-[28px] p-8 text-center">
             <p className="text-gray-500 text-sm uppercase tracking-widest font-semibold mb-2">Ready to feel the difference?</p>
             <h3 className="text-2xl font-extrabold text-gray-900 mb-4">Start living in sync with your body.</h3>
-            <button
-              data-tally-open="vGdWa0" data-tally-layout="modal" data-tally-emoji-text="👋" data-tally-emoji-animation="wave"
-              className="inline-block bg-[#F7941D] text-white px-8 py-3 rounded-full font-bold text-sm hover:bg-[#e8850d] transition-all shadow-lg shadow-orange-200/60 cursor-pointer"
-            >
-              Try Solu for Free
-            </button>
+            <BlogWaitlistButton label="Try Solu for Free" />
           </div>
         </article>
 
