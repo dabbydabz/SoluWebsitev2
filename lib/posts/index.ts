@@ -128,6 +128,7 @@ import isItNormalToFeelMoreConfidentAroundOvulation from "./articles/is-it-norma
 import whyIsMyRestingHeartRateHigherBeforeMyPeriod from "./articles/why-is-my-resting-heart-rate-higher-before-my-period"
 import canMeditationHelpWithPms from "./articles/can-meditation-help-with-pms"
 import isCyclingBadForWomensPelvicHealth from "./articles/is-cycling-bad-for-womens-pelvic-health"
+import doYouRecoverFasterInTheFollicularPhase from "./articles/do-you-recover-faster-in-the-follicular-phase"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -259,6 +260,7 @@ export const posts: Post[] = [
   whyIsMyRestingHeartRateHigherBeforeMyPeriod,
   canMeditationHelpWithPms,
   isCyclingBadForWomensPelvicHealth,
+  doYouRecoverFasterInTheFollicularPhase,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
