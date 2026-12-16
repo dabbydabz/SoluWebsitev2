@@ -93,6 +93,7 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Menstrual Blood Loss", pattern: /\bmenstrual blood loss\b|\bblood do (I|you) lose\b/i },
   { name: "Resting Metabolic Rate", pattern: /\bresting metabolic rate\b|\bburn more calories\b/i },
   { name: "Meditation", pattern: /\bmeditation\b|\bmindfulness\b/i },
+  { name: "Knee Health", pattern: /\bknee (pain|health|osteoarthritis)\b|\bfor your knees\b/i },
 ]
 
 const MIN_ENTITIES = 2

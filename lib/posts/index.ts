@@ -133,6 +133,7 @@ import howMuchBloodDoYouLoseOnYourPeriod from "./articles/how-much-blood-do-you-
 import howLongDoesOvulationLast from "./articles/how-long-does-ovulation-last"
 import doYouBurnMoreCaloriesBeforeYourPeriod from "./articles/do-you-burn-more-calories-before-your-period"
 import canMeditationHelpYouSleepBetter from "./articles/can-meditation-help-you-sleep-better"
+import isCyclingGoodForYourKnees from "./articles/is-cycling-good-for-your-knees"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -269,6 +270,7 @@ export const posts: Post[] = [
   howLongDoesOvulationLast,
   doYouBurnMoreCaloriesBeforeYourPeriod,
   canMeditationHelpYouSleepBetter,
+  isCyclingGoodForYourKnees,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
