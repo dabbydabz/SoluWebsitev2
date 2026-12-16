@@ -129,6 +129,7 @@ import whyIsMyRestingHeartRateHigherBeforeMyPeriod from "./articles/why-is-my-re
 import canMeditationHelpWithPms from "./articles/can-meditation-help-with-pms"
 import isCyclingBadForWomensPelvicHealth from "./articles/is-cycling-bad-for-womens-pelvic-health"
 import doYouRecoverFasterInTheFollicularPhase from "./articles/do-you-recover-faster-in-the-follicular-phase"
+import howMuchBloodDoYouLoseOnYourPeriod from "./articles/how-much-blood-do-you-lose-on-your-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -261,6 +262,7 @@ export const posts: Post[] = [
   canMeditationHelpWithPms,
   isCyclingBadForWomensPelvicHealth,
   doYouRecoverFasterInTheFollicularPhase,
+  howMuchBloodDoYouLoseOnYourPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

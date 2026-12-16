@@ -90,6 +90,7 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Exercise Adherence", pattern: /\bkeep exercising\b|\bexercise (habits?|adherence)\b/i },
   { name: "Dietary Protein", pattern: /\bprotein\b/i },
   { name: "Vitamin D", pattern: /\bvitamin D\b/i },
+  { name: "Menstrual Blood Loss", pattern: /\bmenstrual blood loss\b|\bblood do (I|you) lose\b/i },
 ]
 
 const MIN_ENTITIES = 2
