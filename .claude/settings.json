@@ -6,7 +6,23 @@
       "Bash(git push:*)",
       "Bash(git status:*)",
       "Bash(git log:*)",
-      "Bash(git diff:*)"
+      "Bash(git diff:*)",
+      "Bash(npx tsc --noEmit)",
+      "mcp__ccd_turn__update_plan",
+      "mcp__ccd_turn__wrap_up",
+      "mcp__Claude_Preview__preview_screenshot",
+      "mcp__ccd_session_mgmt__list_sessions",
+      "mcp__terminal__read_terminal",
+      "mcp__Claude_Browser__find",
+      "mcp__Claude_Browser__get_page_text",
+      "mcp__scheduled-tasks__list_scheduled_tasks",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__read",
+      "mcp__Claude_Browser__read_console_messages",
+      "mcp__1a59c906-04da-521d-bda7-7f71b9f9e01c__guide",
+      "mcp__Claude_Browser__read_network_requests",
+      "mcp__Claude_Browser__read_page",
+      "mcp__Claude_Preview__preview_snapshot",
+      "mcp__claude-artifacts__db_list"
     ]
   }
 }
