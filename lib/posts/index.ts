@@ -131,6 +131,7 @@ import isCyclingBadForWomensPelvicHealth from "./articles/is-cycling-bad-for-wom
 import doYouRecoverFasterInTheFollicularPhase from "./articles/do-you-recover-faster-in-the-follicular-phase"
 import howMuchBloodDoYouLoseOnYourPeriod from "./articles/how-much-blood-do-you-lose-on-your-period"
 import howLongDoesOvulationLast from "./articles/how-long-does-ovulation-last"
+import doYouBurnMoreCaloriesBeforeYourPeriod from "./articles/do-you-burn-more-calories-before-your-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -265,6 +266,7 @@ export const posts: Post[] = [
   doYouRecoverFasterInTheFollicularPhase,
   howMuchBloodDoYouLoseOnYourPeriod,
   howLongDoesOvulationLast,
+  doYouBurnMoreCaloriesBeforeYourPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
