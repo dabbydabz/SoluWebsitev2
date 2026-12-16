@@ -134,6 +134,9 @@ import howLongDoesOvulationLast from "./articles/how-long-does-ovulation-last"
 import doYouBurnMoreCaloriesBeforeYourPeriod from "./articles/do-you-burn-more-calories-before-your-period"
 import canMeditationHelpYouSleepBetter from "./articles/can-meditation-help-you-sleep-better"
 import isCyclingGoodForYourKnees from "./articles/is-cycling-good-for-your-knees"
+import doesVitaminDIncreaseOrDecreaseOestrogen from "./articles/does-vitamin-d-increase-or-decrease-oestrogen"
+import howToTellIfYouNeedHrt from "./articles/how-to-tell-if-you-need-hrt"
+import doVaginalLasersWorkForMenopauseSymptoms from "./articles/do-vaginal-lasers-work-for-menopause-symptoms"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -271,6 +274,9 @@ export const posts: Post[] = [
   doYouBurnMoreCaloriesBeforeYourPeriod,
   canMeditationHelpYouSleepBetter,
   isCyclingGoodForYourKnees,
+  doesVitaminDIncreaseOrDecreaseOestrogen,
+  howToTellIfYouNeedHrt,
+  doVaginalLasersWorkForMenopauseSymptoms,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

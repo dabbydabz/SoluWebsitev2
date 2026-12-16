@@ -12,7 +12,6 @@ const post: Post = {
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1471864190281-a93a3070b6de?w=800&q=85",
   readTime: "6 min read",
-  trending: true,
   content: `
 <p>Low vitamin D is linked to longer menstrual cycles, but no study has proven that it causes irregular periods. In a <a href="https://pubmed.ncbi.nlm.nih.gov/42211105/" target="_blank" rel="noopener noreferrer">2026 study of 449 women with polycystic ovary syndrome (PCOS)</a>, cycles longer than 35 days affected 87.2% of those with vitamin D below 20 ng/mL and 70% of those with higher levels.</p>
 
@@ -34,7 +33,7 @@ const post: Post = {
 
 <h2>Will a Vitamin D Supplement Regulate Your Cycle?</h2>
 <p>No trial has yet shown that taking vitamin D makes cycles more regular. A common question is whether a supplement will bring a late period back on schedule. Nobody knows yet. Researchers at the US National Institutes of Health wrote in the <a href="https://pubmed.ncbi.nlm.nih.gov/41352534/" target="_blank" rel="noopener noreferrer">2026 protocol for the inVitD trial</a> that "it is yet unknown if increasing vitamin D levels can regulate menstrual cycles."</p>
-<p>That trial gives women aged 19 to 40 with levels under 20 ng/mL one of two vitamin D doses for three menstrual cycles and tracks ovulation and hormones. Its protocol was published in January 2026, and no results were listed on PubMed in December 2026. For premenstrual syndrome (PMS), a <a href="https://pubmed.ncbi.nlm.nih.gov/42355996/" target="_blank" rel="noopener noreferrer">2026 meta-analysis of 5 trials</a> found vitamin D reduced overall symptom scores, but rated the certainty of that evidence as very low. PCOS has since been renamed, as explained in <a href="/blog/what-is-pmos-and-why-was-pcos-renamed">what PMOS is</a>.</p>
+<p>That trial gives women aged 19 to 40 with levels under 20 ng/mL one of two vitamin D doses for three menstrual cycles and tracks ovulation and hormones. Its protocol was published in January 2026, and no results were listed on PubMed in December 2026. For premenstrual syndrome (PMS), a <a href="https://pubmed.ncbi.nlm.nih.gov/42355996/" target="_blank" rel="noopener noreferrer">2026 meta-analysis of 5 trials</a> found vitamin D reduced overall symptom scores, but rated the certainty of that evidence as very low. PCOS has since been renamed, as explained in <a href="/blog/what-is-pmos-and-why-was-pcos-renamed">what PMOS is</a>. Whether vitamin D moves oestrogen itself is weighed in <a href="/blog/does-vitamin-d-increase-or-decrease-oestrogen">whether vitamin D increases or decreases oestrogen</a>.</p>
 
 <h2>How Much Vitamin D Do Women Need?</h2>
 <p>Adults need 10 micrograms (400 IU) of vitamin D a day, according to the <a href="https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-d/" target="_blank" rel="noopener noreferrer">NHS</a>, and no more than 100 micrograms (4,000 IU) a day because higher doses can be harmful. The Endocrine Society sets the daily allowance for adults under 50 at 15 micrograms (600 IU) and suggests against taking more than that without a medical reason.</p>
