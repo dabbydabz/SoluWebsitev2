@@ -1,6 +1,9 @@
 import { NextRequest, NextResponse } from "next/server"
 import { Resend } from "resend"
 
+const escapeHtml = (s: string) =>
+  s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;")
+
 export async function POST(req: NextRequest) {
   try {
     // Created per request so builds without RESEND_API_KEY (e.g. Vercel previews) don't crash.
@@ -15,6 +18,7 @@ export async function POST(req: NextRequest) {
     const message          = fd.get("message") as string | null
     const partnershipDeal  = fd.get("partnershipDeal") as string | null
     const partnershipIdea  = fd.get("partnershipIdea") as string | null
+    const whySucceed       = fd.get("whySucceed") as string | null
     const cvFile           = fd.get("attachment") as File | null
 
     const rows = [
@@ -26,6 +30,7 @@ export async function POST(req: NextRequest) {
       ...(message          ? [["Message",             message]]          : []),
       ...(partnershipDeal  ? [["Partnership closed",  partnershipDeal]]  : []),
       ...(partnershipIdea  ? [["Solu partnership idea", partnershipIdea]] : []),
+      ...(whySucceed       ? [["Why they'd succeed",  escapeHtml(whySucceed).replace(/\r?\n/g, "<br>")]] : []),
     ]
 
     const tableRows = rows
