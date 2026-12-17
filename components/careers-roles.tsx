@@ -4,19 +4,19 @@ import { useState } from "react"
 const roles = [
   {
     id: "pm",
-    title: "Product Manager",
+    title: "Product & Growth Manager",
     preview:
-      "Solu is building the first wellness app designed around how women actually live, not a generic tracker, but something that understands the rhythm of a woman's cycle and makes her daily life better because of it.",
+      "Solu is live on the App Store and Google Play, and real women are using it every day. We need someone to find out what makes them stay, and build more of it.",
     description:
-      "Solu is building the first wellness app designed around how women actually live, not a generic tracker, but something that understands the rhythm of a woman's cycle and makes her daily life better because of it. As our Product Manager, you'll own the roadmap from the ground up.",
+      "Solu is an AI-powered women's wellness app built for the MENA region, syncing movement, nutrition, rest and mindset to each woman's cycle. The app is live in English and Arabic. As our Product & Growth Manager, you'll own the product and everything that happens once a user is inside the app, working directly with the founder, our engineer, our user experience designer and our marketing manager.",
     bullets: [
-      "Define and prioritise the product roadmap alongside the founding team",
-      "Translate user research and health insights into features women actually want",
-      "Work across design, engineering, and content to ship with intention",
-      "Hold the standard for what \"good\" looks and feels like at Solu",
+      "Own the roadmap and decide what gets built next, and why",
+      "Improve onboarding, activation and retention with real usage data",
+      "Run in-app experiments and ship what wins",
+      "Stay close to our users through research and feedback",
     ],
     closing:
-      "This is a founding-team-adjacent role. You'll have real influence over the direction of the product and genuine equity in what you're building.",
+      "Part-time, 10 to 15 hours a week, reporting to the Founder. 3+ years in product on a consumer mobile app. This role is equity-based until our Seed round is raised, then moves to a salary.",
   },
   {
     id: "smm",
