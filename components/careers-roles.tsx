@@ -1,7 +1,24 @@
 "use client"
 import { useState } from "react"
 
-const roles = [
+type Role = {
+  id: string
+  title: string
+  hidden?: boolean
+  /** Overrides the default "Equity-based" + "Remote" labels */
+  tags?: { label: string; tone: "orange" | "green" }[]
+  preview: string
+  description: string
+  bullets: string[]
+  closing: string
+}
+
+const defaultTags: NonNullable<Role["tags"]> = [
+  { label: "Equity-based", tone: "orange" },
+  { label: "Remote", tone: "green" },
+]
+
+const roles: Role[] = [
   {
     id: "pm",
     title: "Product & Growth Manager",
@@ -17,6 +34,27 @@ const roles = [
     ],
     closing:
       "Part-time, 10 to 15 hours a week, reporting to the Founder. 3+ years in product on a consumer mobile app. This role is equity-based until our Seed round is raised, then moves to a salary.",
+  },
+  {
+    id: "mcl",
+    title: "Marketing & Community Lead",
+    tags: [
+      { label: "Equity-based", tone: "orange" },
+      { label: "Earn commission", tone: "orange" },
+      { label: "Dubai", tone: "green" },
+    ],
+    preview:
+      "We believe no woman should do this alone. Our Hangouts have already brought women together across Dubai, and now we need someone to own that community and the marketing that grows it.",
+    description:
+      "Solu is a cycle-syncing wellness app for women, launching in Dubai in January. As our Marketing & Community Lead, you'll own our marketing, our community and the brand that brings women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
+    bullets: [
+      "Lead Solu's marketing and launch campaigns in Dubai, from idea to execution",
+      "Bring our First Circle, the first women using Solu, together and keep them close",
+      "Plan and host Solu Hangouts with studios, brands and venues across the city",
+      "Shape the brand and content so women trust Solu with their daily routine",
+    ],
+    closing:
+      "Based in Dubai, part-time from 15 hours a week including some evenings and weekends, reporting to the Founder. 3+ years in brand, marketing or community. You earn from day one: a flat fee for every paying Solu+ subscriber you bring in, commission on Hangouts and partnerships, plus equity in Solu. There's a path to full-time and salaried as we grow.",
   },
   {
     id: "smm",
@@ -119,9 +157,10 @@ export function CareersRoles() {
   const [message, setMessage] = useState("")
   const [partnershipDeal, setPartnershipDeal] = useState("")
   const [partnershipIdea, setPartnershipIdea] = useState("")
+  const [whySucceed, setWhySucceed] = useState("")
   const [cvFile, setCvFile] = useState<File | null>(null)
   const [formState, setFormState] = useState<FormState>("idle")
-  const [errors, setErrors] = useState<{ name?: string; email?: string; github?: string }>({})
+  const [errors, setErrors] = useState<{ name?: string; email?: string; github?: string; whySucceed?: string }>({})
 
   const openModal = (roleTitle: string) => {
     setApplyRole(roleTitle)
@@ -133,6 +172,7 @@ export function CareersRoles() {
     setMessage("")
     setPartnershipDeal("")
     setPartnershipIdea("")
+    setWhySucceed("")
     setCvFile(null)
     setErrors({})
   }
@@ -141,12 +181,14 @@ export function CareersRoles() {
 
   const isFSE = applyRole === "Senior Full-Stack Engineer → Tech Lead"
   const isPartnershipManager = applyRole === "Partnership Manager"
+  const isCommunityLead = applyRole === "Marketing & Community Lead"
 
   const validate = () => {
-    const e: { name?: string; email?: string; github?: string } = {}
+    const e: { name?: string; email?: string; github?: string; whySucceed?: string } = {}
     if (!name.trim()) e.name = "Please enter your name."
     if (!email.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) e.email = "Please enter a valid email address."
     if (isFSE && !github.trim()) e.github = "Please share your GitHub profile URL."
+    if (isCommunityLead && !whySucceed.trim()) e.whySucceed = "Please tell us why you'd succeed in this role."
     return e
   }
 
@@ -166,6 +208,7 @@ export function CareersRoles() {
       if (message.trim()) fd.append("message", message.trim())
       if (isPartnershipManager && partnershipDeal.trim()) fd.append("partnershipDeal", partnershipDeal.trim())
       if (isPartnershipManager && partnershipIdea.trim()) fd.append("partnershipIdea", partnershipIdea.trim())
+      if (isCommunityLead) fd.append("whySucceed", whySucceed.trim())
       if (cvFile) fd.append("attachment", cvFile)
       const res = await fetch("/api/apply", {
         method: "POST",
@@ -190,11 +233,17 @@ export function CareersRoles() {
             >
               <div className="px-6 pt-5 pb-2">
                 {/* Title row */}
-                <div className="flex items-start justify-between gap-4">
+                <div className={`flex items-start justify-between ${role.tags ? "flex-col gap-2 sm:flex-row sm:gap-4" : "gap-4"}`}>
                   <p className="text-base font-semibold text-gray-900">{role.title}</p>
-                  <div className="flex gap-2 shrink-0 pt-0.5">
-                    <span className="text-xs font-medium px-3 py-1 rounded-full bg-orange-50 text-[#C06A05]">Equity-based</span>
-                    <span className="text-xs font-medium px-3 py-1 rounded-full bg-green-50 text-green-700">Remote</span>
+                  <div className={`flex shrink-0 pt-0.5 ${role.tags ? "flex-wrap gap-1.5 sm:gap-2" : "gap-2"}`}>
+                    {(role.tags ?? defaultTags).map((tag) => (
+                      <span
+                        key={tag.label}
+                        className={`text-xs font-medium py-1 rounded-full whitespace-nowrap ${role.tags ? "px-2.5 sm:px-3" : "px-3"} ${tag.tone === "orange" ? "bg-orange-50 text-[#C06A05]" : "bg-green-50 text-green-700"}`}
+                      >
+                        {tag.label}
+                      </span>
+                    ))}
                   </div>
                 </div>
 
@@ -344,6 +393,26 @@ export function CareersRoles() {
                       className="w-full px-4 py-2.5 text-sm rounded-xl border border-gray-200 focus:outline-none focus:border-[#F7941D] transition-colors"
                     />
                   </div>
+
+                  {isCommunityLead && (
+                    <div>
+                      <label className="block text-xs font-medium text-gray-500 mb-1.5" htmlFor="apply-why">
+                        Why would you succeed in this role? <span className="text-red-400">*</span>
+                      </label>
+                      <p id="apply-why-hint" className="text-xs text-gray-400 mb-1.5">Be specific. Tell us about a community, event or campaign you made happen, and what you&apos;d do with Solu.</p>
+                      <textarea
+                        id="apply-why"
+                        rows={5}
+                        required
+                        aria-describedby="apply-why-hint"
+                        value={whySucceed}
+                        onChange={(e) => { setWhySucceed(e.target.value); setErrors((p) => ({ ...p, whySucceed: undefined })) }}
+                        placeholder="I'd succeed at this because..."
+                        className="w-full px-4 py-2.5 text-sm rounded-xl border border-gray-200 focus:outline-none focus:border-[#F7941D] transition-colors resize-none"
+                      />
+                      {errors.whySucceed && <p className="text-xs text-red-500 mt-1">{errors.whySucceed}</p>}
+                    </div>
+                  )}
 
                   {isPartnershipManager ? (
                     <>
