@@ -6,13 +6,13 @@ import { CareersRoles } from "@/components/careers-roles"
 
 export const metadata = {
   title: "Careers at Solu: Remote Roles in Women's Health Tech",
-  description: "Join the team building a wellness app designed around how women actually live. Equity-based roles, fully remote.",
+  description: "Join the team building a wellness app designed around how women actually live. Equity-based roles with real ownership.",
   alternates: {
     canonical: "https://www.solu.ae/careers",
   },
   openGraph: {
     title: "Careers at Solu: Remote Roles in Women's Health Tech",
-    description: "Join the team building a wellness app designed around how women actually live. Equity-based roles, fully remote.",
+    description: "Join the team building a wellness app designed around how women actually live. Equity-based roles with real ownership.",
     url: "https://www.solu.ae/careers",
     siteName: "Solu",
     type: "website",
@@ -22,14 +22,13 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Careers at Solu: Remote Roles in Women's Health Tech",
-    description: "Join the team building a wellness app designed around how women actually live. Equity-based roles, fully remote.",
+    description: "Join the team building a wellness app designed around how women actually live. Equity-based roles with real ownership.",
     images: ["https://www.solu.ae/opengraph-image"],
   },
 }
 
 const valuePills = [
   { label: "Real equity", icon: "◆" },
-  { label: "Fully remote", icon: "◎" },
   { label: "Mission first", icon: "♡" },
 ]
 
@@ -41,7 +40,7 @@ export default function CareersPage() {
         "@type": "WebPage",
         "name": "Careers at Solu: Remote Roles in Women's Health Tech",
         "url": "https://www.solu.ae/careers",
-        "description": "Join the team building a wellness app designed around how women actually live. Equity-based roles, fully remote.",
+        "description": "Join the team building a wellness app designed around how women actually live. Equity-based roles with real ownership.",
         "isPartOf": { "@type": "WebSite", "@id": "https://www.solu.ae/#website", "name": "Solu", "url": "https://www.solu.ae" },
         "about": { "@type": "Organization", "@id": "https://www.solu.ae/#organization", "name": "Solu", "url": "https://www.solu.ae" },
         "publisher": { "@type": "Organization", "@id": "https://www.solu.ae/#organization", "name": "Solu", "url": "https://www.solu.ae" },
@@ -73,10 +72,6 @@ export default function CareersPage() {
               <div className="flex items-center gap-2 bg-orange-50 border border-orange-100 rounded-full px-4 py-2">
                 <svg width="14" height="14" fill="none" viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v2M7 11v2M1.5 7h2M10.5 7h2M3.1 3.1l1.4 1.4M9.5 9.5l1.4 1.4M3.1 10.9l1.4-1.4M9.5 4.5l1.4-1.4" stroke="#F7941D" strokeWidth="1.2" strokeLinecap="round"/></svg>
                 <span className="text-sm font-medium text-gray-700">Real equity</span>
-              </div>
-              <div className="flex items-center gap-2 bg-orange-50 border border-orange-100 rounded-full px-4 py-2">
-                <svg width="14" height="14" fill="none" viewBox="0 0 14 14" aria-hidden="true"><circle cx="7" cy="7" r="5.5" stroke="#F7941D" strokeWidth="1.2"/><path d="M7 1.5a5.5 5.5 0 0 1 0 11M1.5 7h11" stroke="#F7941D" strokeWidth="1.2" strokeLinecap="round"/></svg>
-                <span className="text-sm font-medium text-gray-700">Fully remote</span>
               </div>
               <div className="flex items-center gap-2 bg-orange-50 border border-orange-100 rounded-full px-4 py-2">
                 <svg width="14" height="14" fill="none" viewBox="0 -1 14 16" aria-hidden="true"><path d="M7 12S1.5 8.5 1.5 5a5.5 5.5 0 0 1 11 0C12.5 8.5 7 12 7 12z" stroke="#F7941D" strokeWidth="1.2" strokeLinejoin="round"/></svg>

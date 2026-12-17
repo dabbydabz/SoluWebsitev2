@@ -60,17 +60,18 @@ const roles: Role[] = [
     id: "smm",
     title: "Social Media Manager",
     preview:
-      "Women's wellness is one of the most talked-about spaces online right now, and Solu has a genuinely different story to tell. We need someone who understands that space, lives in it, and knows how to turn a mission into content that actually connects.",
+      "Women's wellness is one of the most talked-about spaces online right now, and Solu has a genuinely different story to tell. We need someone who lives in that space and can make Solu a presence women want to follow.",
     description:
-      "Women's wellness is one of the most talked-about spaces online right now, and Solu has a genuinely different story to tell. We need someone who understands that space, lives in it, and knows how to turn a mission into content that actually connects.",
+      "Women's wellness is one of the most talked-about spaces online right now, and Solu has a genuinely different story to tell. As our Social Media Manager, you'll own how Solu shows up on social, day to day. You'll work hand in hand with our Head of Marketing, who sets the brand and strategy, and turn that direction into content women actually stop for.",
     bullets: [
-      "Own Solu's presence on TikTok and Instagram (@solu.ae) from strategy to posting",
-      "Create content that educates, resonates, and builds a loyal community of women",
-      "Stay ahead of trends in women's health, fitness, and wellness content",
-      "Grow our audience in the UAE and across the region ahead of our app launch",
+      "Run Solu's presence on TikTok and Instagram (@solu.ae), from content calendar to posting",
+      "Create content that educates, resonates and feels like Solu every time",
+      "Reply, comment and keep the conversation going with the women who follow us",
+      "Spot trends in women's health, fitness and wellness early, and make them ours",
+      "Track what's landing and plan the next month of content with the Head of Marketing",
     ],
     closing:
-      "You'll be the voice of Solu online. If you've ever felt let down by wellness content that doesn't speak to you as a woman, this is your chance to change that.",
+      "You'll be the voice of Solu on social. If you've ever felt let down by wellness content that doesn't speak to you as a woman, this is your chance to change that.",
   },
   {
     id: "fse",
@@ -96,19 +97,19 @@ const roles: Role[] = [
     id: "hom",
     title: "Head of Marketing",
     preview:
-      "Solu is built on a simple truth: most wellness products fail women because they ignore how a woman's body actually works. We need a Head of Marketing who doesn't just understand that insight, but feels it.",
+      "Most wellness products fail women because they ignore how a woman's body actually works. Solu was built on that insight. We need a Head of Marketing to turn it into a brand women recognise, trust and talk about.",
     description:
-      "Solu is built on a simple truth: most wellness products fail women because they ignore how a woman's body actually works. We need a Head of Marketing who doesn't just understand that insight, but feels it. This is a part-time or fractional role based in Dubai (remote-friendly), with a single mandate: take Solu from where it is now to 5,000 active users, and build the playbook that goes further.",
+      "Most wellness products fail women because they ignore how a woman's body actually works. Solu was built on that insight. As our Head of Marketing, you'll own the Solu brand as a whole: what we stand for, how we speak to women, how we look online, and the strategy that brings it all to market. This is a part-time or fractional role based in Dubai (remote-friendly).",
     bullets: [
-      "Build the GTM strategy from scratch and then execute it yourself, no handoffs",
-      "Own content, community, influencer outreach, and partnerships hands-on",
-      "Translate Solu's core insight into messaging, copy, and campaigns that convert",
-      "Work directly with the PM on activation, retention, and funnel data",
-      "Drive tier conversion from Free to Solu+ and Solu Pro, not just downloads",
-      "Report weekly on what's working, what's not, and what you're changing",
+      "Set Solu's overall marketing strategy, then lead its execution yourself",
+      "Own the brand: our positioning, our message and our tone of voice",
+      "Direct the visual look and feel of Solu online, across the website, social, campaigns and app stores",
+      "Shape how we communicate with our audience, so every touchpoint sounds and feels like Solu",
+      "Plan and run brand campaigns, and report on what's working and what you're changing",
+      "Guide our Social Media Manager so the brand comes to life on social every day",
     ],
     closing:
-      "You report directly to the Founder. There is no team to delegate to yet, which means what you build here is genuinely yours. Equity structured around growth milestones, salary when Seed closes.",
+      "You report directly to the Founder, and the brand you build here is genuinely yours. Equity structured around growth milestones, salary when Seed closes.",
   },
   {
     id: "partnerships",
