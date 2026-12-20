@@ -12,7 +12,6 @@ const post: Post = {
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=85",
   readTime: "6 min read",
-  trending: true,
   content: `
 <p>Vaginal lasers probably make little or no difference to menopause symptoms such as dryness and pain during sex when compared with a sham (fake) treatment. A <a href="https://pubmed.ncbi.nlm.nih.gov/43132118/" target="_blank" rel="noopener noreferrer">2026 Cochrane review of 28 randomised trials in 1,306 women</a>, published in December, found no clinically important short-term benefit over sham for most symptoms of genitourinary syndrome of menopause.</p>
 

@@ -39,7 +39,7 @@ const post: Post = {
 
 <h2>How Does Gut Health Connect to Hormonal Balance?</h2>
 <p>The gut microbiome plays a direct role in oestrogen regulation through a collection of bacteria called the estrobolome. These bacteria produce enzymes that influence how oestrogen is processed and either excreted or reabsorbed. An imbalanced gut microbiome can cause excess oestrogen to be reabsorbed rather than eliminated, contributing to oestrogen dominance.</p>
-<p>Supporting gut health through fermented foods (yoghurt, kefir, kimchi, sauerkraut, miso) and a diverse range of plant foods is one of the most effective dietary strategies for hormonal balance. Prebiotic fibre from garlic, onions, leeks, asparagus, and oats feeds beneficial gut bacteria and supports a healthy estrobolome.</p>
+<p>Supporting gut health through fermented foods (yoghurt, kefir, kimchi, sauerkraut, miso) and a diverse range of plant foods is one of the most effective dietary strategies for hormonal balance. Prebiotic fibre from garlic, onions, leeks, asparagus, and oats feeds beneficial gut bacteria and supports a healthy estrobolome. What studies show about cycles is covered in <a href="/blog/can-your-gut-health-affect-your-period">whether gut health can affect your period</a>.</p>
 
 <h2>How Can You Apply This Practically?</h2>
 <p>Knowing which foods support hormonal balance is useful. Knowing which ones to prioritise on any given day of your cycle is even more powerful. The nutritional demands on your body are not the same in the follicular phase as they are in the luteal phase, and eating to match those shifts produces noticeably better results than a flat approach.</p>

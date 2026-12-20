@@ -137,6 +137,9 @@ import isCyclingGoodForYourKnees from "./articles/is-cycling-good-for-your-knees
 import doesVitaminDIncreaseOrDecreaseOestrogen from "./articles/does-vitamin-d-increase-or-decrease-oestrogen"
 import howToTellIfYouNeedHrt from "./articles/how-to-tell-if-you-need-hrt"
 import doVaginalLasersWorkForMenopauseSymptoms from "./articles/do-vaginal-lasers-work-for-menopause-symptoms"
+import whatHappensDuringAPapSmear from "./articles/what-happens-during-a-pap-smear"
+import howToRaiseOestrogenLevels from "./articles/how-to-raise-oestrogen-levels"
+import canYourGutHealthAffectYourPeriod from "./articles/can-your-gut-health-affect-your-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -277,6 +280,9 @@ export const posts: Post[] = [
   doesVitaminDIncreaseOrDecreaseOestrogen,
   howToTellIfYouNeedHrt,
   doVaginalLasersWorkForMenopauseSymptoms,
+  whatHappensDuringAPapSmear,
+  howToRaiseOestrogenLevels,
+  canYourGutHealthAffectYourPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

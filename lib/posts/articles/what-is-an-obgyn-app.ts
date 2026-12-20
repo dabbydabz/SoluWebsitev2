@@ -56,7 +56,7 @@ const post: Post = {
 <p>Apps like Maven Clinic and Midi Health focus specifically on connecting women with qualified OB-GYNs and menopause specialists remotely. If your primary need is clinical access rather than cycle tracking, these are worth exploring separately.</p>
 
 <h2>Can an app replace your OB-GYN?</h2>
-<p>No. Cervical smears, physical examinations, ultrasounds, and many diagnostic procedures cannot be performed remotely. What a good OB-GYN app can do is help you be a better patient: you arrive at appointments with months of symptom data, clear descriptions of your cycle patterns, and specific questions, rather than trying to recall how you felt three months ago from memory.</p>
+<p>No. <a href="/blog/what-happens-during-a-pap-smear">Cervical smears</a>, physical examinations, ultrasounds, and many diagnostic procedures cannot be performed remotely. What a good OB-GYN app can do is help you be a better patient: you arrive at appointments with months of symptom data, clear descriptions of your cycle patterns, and specific questions, rather than trying to recall how you felt three months ago from memory.</p>
 <p>Research consistently shows that women who track their symptoms and arrive prepared receive more accurate diagnoses in fewer visits. If you have been dealing with unexplained symptoms like heavy bleeding, irregular cycles, or significant hormonal fluctuations, tracking them consistently in an app like <a href="https://www.solu.ae" target="_blank" rel="noopener noreferrer">Solu</a> before your next appointment could make a meaningful difference to the quality of care you receive.</p>
 
 <h2>Related Reading</h2>

@@ -43,7 +43,7 @@ const post: Post = {
 
 <h2>Is Breast Self-Awareness Better Than a Formal Self-Exam?</h2>
 <p>Breast self-awareness, knowing what is normal for one's own breasts, is the approach <a href="https://www.acog.org/womens-health/faqs/mammography-and-other-screening-tests-for-breast-problems" target="_blank" rel="noopener noreferrer">ACOG</a> recommends, rather than a rigid exam routine. ACOG explains that "breast self-awareness focuses on having a sense of what is normal for your breasts so that you can tell if there are changes." It adds that breast cancer is often found by a woman herself.</p>
-<p>Self-checks sit alongside clinical screening, not in place of it. In 2026, ACOG's patient guidance suggests a clinical breast exam every 1 to 3 years for women aged 25 to 39 at average risk, and every year from 40, with screening mammograms every 1 to 2 years from 40.</p>
+<p>Self-checks sit alongside clinical screening, not in place of it. In 2026, ACOG's patient guidance suggests a clinical breast exam every 1 to 3 years for women aged 25 to 39 at average risk, and every year from 40, with screening mammograms every 1 to 2 years from 40. Cervical screening runs on its own schedule, covered in <a href="/blog/what-happens-during-a-pap-smear">what happens during a Pap smear</a>.</p>
 
 <h2>When Should You See a GP About a Breast Change?</h2>
 <p>See a GP about a lump or swelling in the breast, chest or armpit, any change that is not normal for you, or breast or armpit pain that does not go away, as the NHS advises. A lump that is still there after a period has ended needs checking even if it felt tender beforehand.</p>
