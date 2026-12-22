@@ -47,15 +47,20 @@ function welcomeEmailHtml(name: string): string {
               You just locked in one of the first 300 founding member spots. That means <strong style="color:#111111;">AED 149.99/year, locked in forever</strong>, even as the price goes up.
             </p>
             <p style="margin:0 0 28px;font-size:15px;line-height:1.7;color:#555555;">
-              Solu opens to everyone in <strong style="color:#111111;">January</strong>. Watch your inbox, because First Circle members get in first.
+              <strong style="color:#111111;">Solu is live.</strong> Download it now on iPhone or Android.
             </p>
 
-            <!-- CTA button -->
+            <!-- Store buttons -->
             <table cellpadding="0" cellspacing="0" width="100%" style="margin-bottom:28px;">
               <tr>
-                <td align="center">
-                  <a href="https://solu.ae/pricing" style="display:inline-block;background:#F7941D;color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 32px;border-radius:100px;">
-                    Start your free trial
+                <td align="center" width="50%" style="padding:0 6px 0 0;">
+                  <a href="https://apps.apple.com/ae/app/solu-womens-wellness-cycle/id6844181669" style="display:block;background:#F7941D;color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 12px;border-radius:100px;text-align:center;">
+                    App Store
+                  </a>
+                </td>
+                <td align="center" width="50%" style="padding:0 0 0 6px;">
+                  <a href="https://play.google.com/store/apps/details?id=com.solu.solumobile" style="display:block;background:#F7941D;color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 12px;border-radius:100px;text-align:center;">
+                    Google Play
                   </a>
                 </td>
               </tr>
