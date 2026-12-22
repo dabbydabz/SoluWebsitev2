@@ -44,7 +44,7 @@ const roles: Role[] = [
       { label: "Dubai", tone: "green" },
     ],
     preview:
-      "We believe no woman should do this alone. Our Hangouts have already brought women together across Dubai, and now we need someone to own that community and the marketing that grows it.",
+      "We believe no woman should do this alone. Our Hangouts have already brought women together across Dubai, and now we need someone to own that community and grow it.",
     description:
       "Solu is a cycle-syncing wellness app for women, launching in Dubai in January. As our Marketing & Community Lead, you'll own our community and the experiences that bring women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
     bullets: [
