@@ -46,12 +46,12 @@ const roles: Role[] = [
     preview:
       "We believe no woman should do this alone. Our Hangouts have already brought women together across Dubai, and now we need someone to own that community and the marketing that grows it.",
     description:
-      "Solu is a cycle-syncing wellness app for women, launching in Dubai in January. As our Marketing & Community Lead, you'll own our marketing, our community and the brand that brings women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
+      "Solu is a cycle-syncing wellness app for women, launching in Dubai in January. As our Marketing & Community Lead, you'll own our community and the experiences that bring women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
     bullets: [
-      "Lead Solu's marketing and launch campaigns in Dubai, from idea to execution",
+      "Run launch campaigns on the ground in Dubai with our Head of Marketing",
       "Bring our First Circle, the first women using Solu, together and keep them close",
       "Plan and host Solu Hangouts with studios, brands and venues across the city",
-      "Shape the brand and content so women trust Solu with their daily routine",
+      "Tell the story of every Hangout and the women in it",
     ],
     closing:
       "Based in Dubai, part-time from 15 hours a week including some evenings and weekends, reporting to the Founder. 3+ years in brand, marketing or community. You earn from day one: a flat fee for every paying Solu+ subscriber you bring in, commission on Hangouts and partnerships, plus equity in Solu. There's a path to full-time and salaried as we grow.",
