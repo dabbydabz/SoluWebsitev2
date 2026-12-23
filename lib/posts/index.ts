@@ -140,6 +140,7 @@ import doVaginalLasersWorkForMenopauseSymptoms from "./articles/do-vaginal-laser
 import whatHappensDuringAPapSmear from "./articles/what-happens-during-a-pap-smear"
 import howToRaiseOestrogenLevels from "./articles/how-to-raise-oestrogen-levels"
 import canYourGutHealthAffectYourPeriod from "./articles/can-your-gut-health-affect-your-period"
+import isYourSkinBetterInTheFollicularPhase from "./articles/is-your-skin-better-in-the-follicular-phase"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -283,6 +284,7 @@ export const posts: Post[] = [
   whatHappensDuringAPapSmear,
   howToRaiseOestrogenLevels,
   canYourGutHealthAffectYourPeriod,
+  isYourSkinBetterInTheFollicularPhase,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
