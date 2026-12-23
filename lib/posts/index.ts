@@ -145,6 +145,7 @@ import whyDoIFeelDizzyOnMyPeriod from "./articles/why-do-i-feel-dizzy-on-my-peri
 import areYouStrongerDuringOvulation from "./articles/are-you-stronger-during-ovulation"
 import whyAmISoAngryBeforeMyPeriod from "./articles/why-am-i-so-angry-before-my-period"
 import doIceBathsWorkForWomen from "./articles/do-ice-baths-work-for-women"
+import isHikingGoodForYourMentalHealth from "./articles/is-hiking-good-for-your-mental-health"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -293,6 +294,7 @@ export const posts: Post[] = [
   areYouStrongerDuringOvulation,
   whyAmISoAngryBeforeMyPeriod,
   doIceBathsWorkForWomen,
+  isHikingGoodForYourMentalHealth,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
