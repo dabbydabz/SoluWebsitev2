@@ -142,6 +142,7 @@ import howToRaiseOestrogenLevels from "./articles/how-to-raise-oestrogen-levels"
 import canYourGutHealthAffectYourPeriod from "./articles/can-your-gut-health-affect-your-period"
 import isYourSkinBetterInTheFollicularPhase from "./articles/is-your-skin-better-in-the-follicular-phase"
 import whyDoIFeelDizzyOnMyPeriod from "./articles/why-do-i-feel-dizzy-on-my-period"
+import areYouStrongerDuringOvulation from "./articles/are-you-stronger-during-ovulation"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -287,6 +288,7 @@ export const posts: Post[] = [
   canYourGutHealthAffectYourPeriod,
   isYourSkinBetterInTheFollicularPhase,
   whyDoIFeelDizzyOnMyPeriod,
+  areYouStrongerDuringOvulation,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
