@@ -36,7 +36,7 @@ const post: Post = {
 
 <h2>How Should Cold-Water Immersion Be Used for Sore Legs?</h2>
 <p>Cold-water immersion works best as one 11 to 15 minute soak at 11 to 15°C, or two 5-minute dips at 10°C with a 2-minute break, according to ACSM. The <a href="https://acsm.org/cold-water-immersion-friend-froze/" target="_blank" rel="noopener noreferrer">ACSM article</a> concludes that "the body of research seems to support the use of CWI as a passive recovery tool."</p>
-<p>There is a trade-off for strength goals. ACSM cites a 2015 study of 24 men in which an immediate cold bath after training reduced strength and muscle gains over 12 weeks, so it suggests waiting 4 to 6 hours. ACSM also lists heart disease, uncontrolled high blood pressure and Raynaud's disease among reasons to avoid cold plunges.</p>
+<p>There is a trade-off for strength goals. ACSM cites a 2015 study of 24 men in which an immediate cold bath after training reduced strength and muscle gains over 12 weeks, so it suggests waiting 4 to 6 hours. ACSM also lists heart disease, uncontrolled high blood pressure and Raynaud's disease among reasons to avoid cold plunges. What trials in women found is covered in <a href="/blog/do-ice-baths-work-for-women">whether ice baths work for women</a>.</p>
 <p>The newest comparison, an <a href="https://pubmed.ncbi.nlm.nih.gov/43005223/" target="_blank" rel="noopener noreferrer">October 2026 network meta-analysis of 35 trials</a> in Frontiers in Bioengineering and Biotechnology, ranked whole-body cryotherapy and light therapy highest at 24 and 48 hours. Both need clinic equipment, so massage and cold water remain the practical options at home.</p>
 
 <h2>Does the Menstrual Cycle Change Muscle Soreness?</h2>
