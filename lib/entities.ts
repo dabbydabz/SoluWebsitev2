@@ -98,6 +98,7 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Cervical Screening", pattern: /\bpap (smears?|tests?)\b|\bcervical screening\b/i },
   { name: "Gut Microbiome", pattern: /\bgut (health|microbiome|microbiota|bacteria)\b/i },
   { name: "Period Dizziness", pattern: /\bdizzy (on|during) (my|your|a) period\b|\bperiod dizziness\b/i },
+  { name: "Premenstrual Irritability", pattern: /\bpremenstrual (anger|irritability)\b|\bangry before (my|your|a) period\b/i },
 ]
 
 const MIN_ENTITIES = 2
