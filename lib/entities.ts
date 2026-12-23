@@ -97,6 +97,7 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Vaginal Laser Therapy", pattern: /\bvaginal lasers?\b|\bvaginal laser therapy\b/i },
   { name: "Cervical Screening", pattern: /\bpap (smears?|tests?)\b|\bcervical screening\b/i },
   { name: "Gut Microbiome", pattern: /\bgut (health|microbiome|microbiota|bacteria)\b/i },
+  { name: "Period Dizziness", pattern: /\bdizzy (on|during) (my|your|a) period\b|\bperiod dizziness\b/i },
 ]
 
 const MIN_ENTITIES = 2
