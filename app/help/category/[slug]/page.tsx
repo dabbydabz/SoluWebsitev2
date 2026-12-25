@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import Link from "next/link"
 import { SoluHeader } from "@/components/solu-header"
 import { SoluFooter } from "@/components/solu-footer"
+import { helpMetadata } from "@/lib/help-metadata"
 import {
   helpCategories,
   getArticlesByCategory,
@@ -18,11 +19,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const category = helpCategories.find((c) => c.slug === slug)
   if (!category) return {}
-  return {
+  return helpMetadata({
     title: `${category.label} | Solu Help`,
     description: category.description,
-    alternates: { canonical: `https://www.solu.ae/help/category/${slug}` },
-  }
+    url: `https://www.solu.ae/help/category/${slug}`,
+  })
 }
 
 export default async function CategoryPage({ params }: Props) {

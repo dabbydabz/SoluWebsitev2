@@ -1,7 +1,6 @@
 "use client"
 
-export const APP_STORE_URL   = "https://apps.apple.com/ae/app/solu-womens-wellness-cycle/id6844181669"
-export const GOOGLE_PLAY_URL = "https://play.google.com/store/apps/details?id=com.solu.solumobile"
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/app-links"
 
 const STORE_BUTTONS = [
   {

@@ -4,6 +4,7 @@ import { SoluHeader } from "@/components/solu-header"
 import { SoluFooter } from "@/components/solu-footer"
 import { HelpSearch } from "@/components/help-search"
 import { JsonLd } from "@/components/json-ld"
+import { helpMetadata } from "@/lib/help-metadata"
 import {
   helpCategories,
   helpArticles,
@@ -11,16 +12,11 @@ import {
   popularSlugs,
 } from "@/lib/help-articles"
 
-export const metadata: Metadata = {
+export const metadata: Metadata = helpMetadata({
   title: "Help Centre: Using the Solu App | Solu",
   description: "Find answers to your questions about Solu: cycle tracking, phases, subscriptions, privacy, and more.",
-  alternates: { canonical: "https://www.solu.ae/help" },
-  openGraph: {
-    title: "Help Centre: Using the Solu App | Solu",
-    description: "Find answers to your questions about Solu: cycle tracking, phases, subscriptions, privacy, and more.",
-    url: "https://www.solu.ae/help",
-  },
-}
+  url: "https://www.solu.ae/help",
+})
 
 const categoryIcons: Record<string, React.ReactNode> = {
   "getting-started": (

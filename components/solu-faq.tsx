@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "What countries is Solu available in?",
-    a: "Solu is built in Dubai and designed for women everywhere. The app will be available globally on iOS at launch.",
+    a: "Solu is built in Dubai and designed for women everywhere. The app is live on the App Store for iPhone and on Google Play for Android. Availability depends on your country's store.",
   },
 ]
 
