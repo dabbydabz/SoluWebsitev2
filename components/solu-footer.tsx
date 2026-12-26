@@ -1,4 +1,5 @@
 import Image from "next/image"
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/app-links"
 
 export function SoluFooter() {
   return (
@@ -47,9 +48,11 @@ export function SoluFooter() {
             ))}
           </div>
 
-          {/* Social */}
-          <div className="flex items-center gap-4">
+          {/* Store listings + social */}
+          <div className="flex flex-wrap items-center gap-4">
             {[
+              { label: "App Store", href: APP_STORE_URL },
+              { label: "Google Play", href: GOOGLE_PLAY_URL },
               { label: "Instagram", href: "https://www.instagram.com/solu.ae" },
               { label: "TikTok", href: "https://www.tiktok.com/@solu.ae" },
             ].map((s) => (

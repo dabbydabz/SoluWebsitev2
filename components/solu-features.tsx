@@ -130,7 +130,6 @@ export function SoluFeatures() {
                 {/* Screen content */}
                 <div className="flex flex-col items-center gap-3 px-4 text-center">
                   <Image src="/images/solu-favicon.png" alt="Solu" width={56} height={56} className="object-contain" />
-                  <p className="text-white/20 text-[10px] tracking-[0.2em] uppercase font-semibold">Coming soon</p>
                 </div>
                 {/* Home indicator */}
                 <div className="absolute bottom-2.5 left-1/2 -translate-x-1/2 w-20 h-1 bg-white/15 rounded-full" />

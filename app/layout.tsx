@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next"
 import Script from "next/script"
 import { JsonLd } from "@/components/json-ld"
 import { WaitlistPopup } from "@/components/waitlist-popup"
+import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/app-links"
 import "./globals.css"
 
 const inter = Inter({
@@ -79,6 +80,8 @@ export default function RootLayout({
               "sameAs": [
                 "https://www.instagram.com/solu.ae",
                 "https://www.tiktok.com/@solu.ae",
+                APP_STORE_URL,
+                GOOGLE_PLAY_URL,
               ],
               "knowsAbout": [
                 "Women's health",

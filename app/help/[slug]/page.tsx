@@ -4,6 +4,7 @@ import Link from "next/link"
 import { SoluHeader } from "@/components/solu-header"
 import { SoluFooter } from "@/components/solu-footer"
 import { JsonLd } from "@/components/json-ld"
+import { helpMetadata } from "@/lib/help-metadata"
 import {
   getArticleBySlug,
   helpArticles,
@@ -21,16 +22,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params
   const article = getArticleBySlug(slug)
   if (!article) return {}
-  return {
+  return helpMetadata({
     title: `${article.title} | Solu Help`,
     description: article.summary,
-    alternates: { canonical: `https://www.solu.ae/help/${slug}` },
-    openGraph: {
-      title: `${article.title} | Solu Help`,
-      description: article.summary,
-      url: `https://www.solu.ae/help/${slug}`,
-    },
-  }
+    url: `https://www.solu.ae/help/${slug}`,
+  })
 }
 
 function readTime(blocks: Block[]): number {

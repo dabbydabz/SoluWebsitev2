@@ -46,7 +46,7 @@ const roles: Role[] = [
     preview:
       "We believe no woman should do this alone. Our Hangouts have already brought women together across Dubai, and now we need someone to own that community and grow it.",
     description:
-      "Solu is a cycle-syncing wellness app for women, launching in Dubai in January. As our Marketing & Community Lead, you'll own our community and the experiences that bring women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
+      "Solu is a cycle-syncing wellness app for women. The app is live on the App Store and Google Play, with our public launch in Dubai in January. As our Marketing & Community Lead, you'll own our community and the experiences that bring women into it, working directly with the founder. Trust is the whole job here. Women will join because they believe you, and stay because you kept showing up.",
     bullets: [
       "Run launch campaigns on the ground in Dubai with our Head of Marketing",
       "Bring our First Circle, the first women using Solu, together and keep them close",
@@ -138,7 +138,7 @@ const roles: Role[] = [
       "Build and manage Solu's financial model, forecasts, and reporting infrastructure",
       "Lead our investor relations strategy from first contact to term sheet",
       "Prepare pitch materials and financial due diligence documentation",
-      "Advise the founding team on financial decisions as we scale toward launch",
+      "Advise the founding team on financial decisions as we scale",
     ],
     closing:
       "Early-stage finance roles like this rarely come with the kind of equity and strategic scope we're offering. If you've helped a company raise before and want to do it again for something you believe in, we'd love to talk.",
