@@ -4,11 +4,11 @@ import { useState } from "react"
 const faqs = [
   {
     q: "Can I use Solu for free?",
-    a: "Yes. Solu has a free tier that includes cycle tracking, four-phase guidance and daily health actions — no credit card required. You can upgrade to Solu+ at any time to unlock the full experience.",
+    a: "Yes. Solu has a free tier that includes cycle tracking, four-phase guidance and daily health actions. No credit card required. You can upgrade to Solu+ at any time to unlock the full experience.",
   },
   {
     q: "What's the difference between Solu Free and Solu+?",
-    a: "Solu Free gives you cycle tracking, four-phase guidance, daily Move, Nourish, Rest and Mind actions, core Smart Insights, one active goal and community access — all at no cost. Solu+ adds personalised insights for every phase of your cycle, full flexibility to customise your daily actions, up to three goals with full progress history, a monthly cycle report, member pricing on Hangouts, a weekly phase forecast and early access to every new Solu feature.",
+    a: "Solu Free gives you cycle tracking, four-phase guidance, daily Move, Nourish, Rest and Mind actions, core Smart Insights, one active goal and community access, all at no cost. Solu+ adds personalised insights for every phase of your cycle, full flexibility to customise your daily actions, up to three goals with full progress history, a monthly cycle report, member pricing on Hangouts, a weekly phase forecast and early access to every new Solu feature.",
   },
   {
     q: 'What does “founding member” mean?',
@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Can I cancel anytime?",
-    a: "Yes. You can cancel your Solu+ subscription at any time from your account settings. You keep access until the end of your current billing period — no questions asked.",
+    a: "Yes. You can cancel your Solu+ subscription at any time from your account settings. You keep access until the end of your current billing period. No questions asked.",
   },
   {
     q: "Is my health data private?",
@@ -24,7 +24,7 @@ const faqs = [
   },
   {
     q: "What is cycle syncing?",
-    a: "Cycle syncing is the practice of aligning your workouts, nutrition, sleep and daily habits to the four phases of your menstrual cycle — menstrual, follicular, ovulatory and luteal. Each phase comes with different hormone levels that affect your energy, mood and recovery. Solu tracks your phase in real time and adapts your daily guidance accordingly.",
+    a: "Cycle syncing is the practice of aligning your workouts, nutrition, sleep and daily habits to the four phases of your menstrual cycle: menstrual, follicular, ovulatory and luteal. Each phase comes with different hormone levels that affect your energy, mood and recovery. Solu tracks your phase in real time and adapts your daily guidance accordingly.",
   },
   {
     q: "What countries is Solu available in?",
