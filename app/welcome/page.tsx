@@ -33,7 +33,7 @@ export default function WelcomePage() {
       <div className="absolute top-[18%] left-1/2 -translate-x-1/2 -translate-y-1/2 w-[640px] h-[420px] bg-[#FC7B00] opacity-[0.14] blur-[140px] rounded-full pointer-events-none" />
       <div className="absolute top-[62%] left-1/2 -translate-x-1/2 w-[420px] h-[320px] bg-[#B48AE8] opacity-[0.10] blur-[130px] rounded-full pointer-events-none" />
 
-      <div className="relative z-10 max-w-md w-full text-center">
+      <div className="relative z-10 max-w-md sm:max-w-xl w-full text-center">
 
         {/* Logo */}
         <Link href="/" className="inline-block">
@@ -60,7 +60,7 @@ export default function WelcomePage() {
         </div>
 
         {/* Unlocked card, styled like the Solu+ pricing card */}
-        <div className="mt-12 bg-white rounded-[28px] p-2.5 shadow-[0_18px_60px_rgba(0,0,0,0.5)] text-left">
+        <div className="mt-12 max-w-md mx-auto bg-white rounded-[28px] p-2.5 shadow-[0_18px_60px_rgba(0,0,0,0.5)] text-left">
           <div
             className="rounded-[20px] bg-[#FBE9E4] p-6 relative overflow-hidden"
             style={{ transform: "translateZ(0)", isolation: "isolate", WebkitMaskImage: "-webkit-radial-gradient(white, black)" } as React.CSSProperties}
