@@ -67,33 +67,21 @@ export function SoluAppShowcase() {
   const track = useRef<HTMLDivElement>(null)
   const { scrollYProgress: p } = useScroll({ target: track, offset: ["start start", "end end"] })
 
-  const bg = useTransform(p, [0, 0.5, 1], ["#FBE9E4", "#FAE4EC", "#F1E8F8"])
+  const bg = useTransform(p, [0, 0.5, 1], ["#FCEBDD", "#FCE6D6", "#FBE4D9"])
   const blobA = useTransform(p, [0, 1], [0, 160])
   const blobB = useTransform(p, [0, 1], [0, -120])
 
   return (
     <section id="for-you" aria-label="The Solu app" className="relative">
-      {/* Intro */}
-      <motion.div style={{ backgroundColor: bg }} className="relative overflow-hidden">
-        <div className="absolute w-[520px] h-[420px] rounded-full bg-[#F4A88A] blur-[110px] -top-[120px] -left-[160px] opacity-50 pointer-events-none" />
-        <div className="absolute w-[460px] h-[420px] rounded-full bg-[#B48AE8] blur-[110px] -top-[80px] -right-[160px] opacity-40 pointer-events-none" />
-        <div className="relative z-10 max-w-3xl mx-auto px-6 pt-24 sm:pt-32 pb-6 sm:pb-10 text-center">
-          <div className="inline-flex items-center border border-[#F7941D]/60 text-[#F7941D] text-sm font-semibold px-5 py-2 rounded-full mb-5 select-none">
-            The Solu app
-          </div>
-          <h2 className="font-black text-gray-900 leading-[1.1] tracking-tight text-4xl sm:text-5xl lg:text-6xl">
-            Built around <span className="font-light text-[1.15em]">your</span> cycle.
-          </h2>
-          <p className="text-[#3A3A3C] text-base sm:text-lg mt-4">Scroll to see what a day with Solu looks like.</p>
-        </div>
-      </motion.div>
+      {/* Soft entry from the white section above */}
+      <div className="h-16 bg-gradient-to-b from-white to-[#FCEBDD]" />
 
       {/* Scroll track */}
       <div ref={track} className="relative h-[360vh]">
         <motion.div style={{ backgroundColor: bg }} className="sticky top-0 h-[100svh] overflow-hidden">
           {/* Drifting blobs */}
-          <motion.div style={{ y: blobA }} className="absolute w-[600px] h-[500px] rounded-full bg-[#F4A88A] blur-[110px] -top-[200px] -left-[180px] opacity-50 pointer-events-none" />
-          <motion.div style={{ y: blobB }} className="absolute w-[520px] h-[500px] rounded-full bg-[#B48AE8] blur-[110px] top-[30%] -right-[160px] opacity-40 pointer-events-none" />
+          <motion.div style={{ y: blobA }} className="absolute w-[600px] h-[500px] rounded-full bg-[#F9A65A] blur-[110px] -top-[200px] -left-[180px] opacity-45 pointer-events-none" />
+          <motion.div style={{ y: blobB }} className="absolute w-[520px] h-[500px] rounded-full bg-[#F7941D] blur-[120px] top-[30%] -right-[160px] opacity-30 pointer-events-none" />
           <div className="absolute w-[560px] h-[460px] rounded-full bg-[#F3B48C] blur-[110px] -bottom-[200px] left-[20%] opacity-50 pointer-events-none" />
 
           <div className="relative z-10 h-full max-w-6xl mx-auto px-6 lg:px-12 flex flex-col lg:flex-row items-center justify-center gap-4 sm:gap-8 lg:gap-16 pt-20 pb-6 lg:py-0">
@@ -517,7 +505,7 @@ function EventPopout({ p }: { p: MotionValue<number> }) {
       </motion.div>
 
       <motion.div style={{ opacity, x, y }} className="absolute -right-[80px] top-[505px] w-[230px] bg-white rounded-2xl p-3 shadow-[0_30px_60px_rgba(80,30,60,0.25)]">
-        <div className="relative h-[70px] rounded-xl overflow-hidden bg-gradient-to-br from-[#F4A88A] via-[#E8A0B8] to-[#B48AE8] flex items-end p-2">
+        <div className="relative h-[70px] rounded-xl overflow-hidden bg-gradient-to-br from-[#F9A65A] via-[#F4A88A] to-[#E8A0B8] flex items-end p-2">
           <span className="absolute top-2 right-2 text-[8px] font-bold bg-white rounded-full px-2 py-0.5 text-gray-800">Hangout</span>
           <MapPin size={14} color="white" />
           <span className="text-[9px] text-white font-semibold ml-1">Dubai</span>
