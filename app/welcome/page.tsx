@@ -1,87 +1,96 @@
 import Link from "next/link"
 import type { Metadata } from "next"
+import { StoreButtons } from "@/components/store-buttons"
 
 export const metadata: Metadata = {
-  title: "You're in | Solu",
-  description: "Welcome to the Solu waitlist.",
+  title: "Welcome to Solu+ | Solu",
+  description: "Your Solu+ membership is active. Download Solu to get started.",
   robots: { index: false, follow: false },
+}
+
+const UNLOCKED = [
+  "Insights for every phase of your cycle",
+  "Your weekly phase forecast",
+  "A monthly cycle report",
+  "Member pricing on Hangouts",
+]
+
+function Check() {
+  return (
+    <span className="w-5 h-5 rounded-full bg-[#F7941D]/15 flex items-center justify-center shrink-0">
+      <svg viewBox="0 0 10 10" className="w-2.5 h-2.5" aria-hidden="true">
+        <path d="M2 5.2l1.9 1.9 4-4.3" fill="none" stroke="#F7941D" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    </span>
+  )
 }
 
 export default function WelcomePage() {
   return (
-    <main className="min-h-screen bg-[#0D0D0D] flex flex-col items-center justify-center px-6 relative overflow-hidden">
+    <div className="relative min-h-screen bg-[#FBE9E4] overflow-hidden">
 
-      {/* Background glows */}
-      <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[400px] bg-[#F7941D] opacity-[0.12] blur-[140px] rounded-full pointer-events-none" />
-      <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[400px] h-[300px] bg-[#5B9A2E] opacity-[0.08] blur-[120px] rounded-full pointer-events-none" />
+      {/* Gradient blobs, same as the early-access page */}
+      <div className="absolute w-[600px] h-[500px] rounded-full bg-[#F4A88A] blur-[100px] -top-[200px] -left-[100px] opacity-60 pointer-events-none" />
+      <div className="absolute w-[500px] h-[500px] rounded-full bg-[#B48AE8] blur-[100px] -top-[150px] -right-[50px] opacity-50 pointer-events-none" />
+      <div className="absolute w-[600px] h-[500px] rounded-full bg-[#F3B48C] blur-[100px] bottom-0 right-0 opacity-60 pointer-events-none" />
 
-      <div className="relative z-10 max-w-lg w-full text-center space-y-8">
+      <main className="relative z-10 flex flex-col items-center min-h-screen px-6 pt-10 pb-16 sm:pt-14 text-center">
 
         {/* Logo */}
-        <div className="flex justify-center">
-          <img
-            src="/images/solu-logo-full.png"
-            alt="Solu"
-            className="h-20 w-auto object-contain"
-          />
-        </div>
-
-        {/* Tick */}
-        <div className="flex justify-center">
-          <div className="w-20 h-20 rounded-full bg-[#F7941D]/15 border border-[#F7941D]/30 flex items-center justify-center">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#F7941D" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-              <polyline points="20 6 9 17 4 12" />
-            </svg>
-          </div>
-        </div>
+        <Link href="/" className="inline-block">
+          <img src="/images/solu-logo-full.png" alt="Solu" className="h-16 w-auto object-contain mx-auto" />
+        </Link>
 
         {/* Heading */}
-        <div className="space-y-3">
-          <p className="text-[#F7941D] text-sm font-semibold uppercase tracking-widest">
-            You're on the list
-          </p>
-          <h1 className="text-4xl sm:text-5xl font-extrabold text-white leading-tight tracking-tight">
-            Welcome to Solu.
+        <div className="mt-10 sm:mt-14 w-full max-w-xl">
+          <h1 className="font-semibold text-gray-900 leading-[1.1] tracking-tight whitespace-nowrap text-[9.5vw] sm:text-6xl">
+            Welcome to <span className="font-light text-[1.1em]">Solu+</span>
           </h1>
-          <p className="text-white/50 text-lg leading-relaxed font-light max-w-sm mx-auto">
-            Thank you for joining. We're building something we genuinely believe will change how women experience their health, and we can't wait to share it with you.
+          <p className="mt-4 text-[#3A3A3C] text-base leading-relaxed max-w-[340px] mx-auto">
+            Download Solu and sign in with the email you used at checkout. <span className="font-semibold">Your membership is already there.</span>
           </p>
         </div>
 
-        {/* Divider */}
-        <div className="w-16 h-px bg-white/10 mx-auto" />
-
-        {/* What's next */}
-        <div className="space-y-4 text-left">
-          <p className="text-white/30 text-xs font-semibold uppercase tracking-widest text-center">What happens next</p>
-          <div className="space-y-3">
-            {[
-              { step: "1", text: "We'll email you as soon as early access opens." },
-              { step: "2", text: "You'll be among the first to try the full Solu experience." },
-              { step: "3", text: "Your feedback will shape what we build next." },
-            ].map((item) => (
-              <div key={item.step} className="flex items-start gap-4 bg-white/5 border border-white/10 rounded-2xl px-5 py-4">
-                <span className="w-6 h-6 rounded-full bg-[#F7941D]/20 border border-[#F7941D]/30 text-[#F7941D] text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">
-                  {item.step}
-                </span>
-                <p className="text-white/60 text-sm leading-relaxed font-light">{item.text}</p>
-              </div>
-            ))}
-          </div>
+        {/* Store buttons */}
+        <div className="mt-8 w-full">
+          <StoreButtons variant="dark" />
         </div>
 
-        {/* Back to site */}
+        {/* Unlocked card, same card style as the early-access form */}
+        <div className="mt-10 w-full max-w-sm bg-white/80 border border-gray-200/80 rounded-2xl px-6 py-6 shadow-lg backdrop-blur-md text-left">
+          <div className="flex items-center justify-between">
+            <p className="text-[17px] font-bold text-gray-900">Now unlocked</p>
+            <span className="text-[11px] font-semibold bg-[#B48AE8]/15 text-[#7B4FB8] px-3 py-1.5 rounded-full">Solu+</span>
+          </div>
+          <ul className="mt-4 space-y-3">
+            {UNLOCKED.map((item) => (
+              <li key={item} className="flex items-center gap-3 text-[15px] text-[#2C2C2E]">
+                <Check />
+                {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        {/* Help */}
+        <p className="mt-10 text-[#3A3A3C]/70 text-sm">
+          Need a hand?{" "}
+          <a href="mailto:hello@solu.ae" className="text-gray-900 font-semibold underline underline-offset-4 hover:text-[#F7941D]">
+            hello@solu.ae
+          </a>
+        </p>
+
         <Link
           href="/"
-          className="inline-flex items-center gap-2 text-white/40 text-sm font-medium hover:text-white/70 transition-colors"
+          className="mt-4 inline-flex items-center gap-2 text-[#3A3A3C]/60 text-sm font-medium hover:text-gray-900 transition-colors"
         >
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path d="M19 12H5M12 5l-7 7 7 7" />
           </svg>
           Back to solu.ae
         </Link>
 
-      </div>
-    </main>
+      </main>
+    </div>
   )
 }
