@@ -1,7 +1,7 @@
 import { SoluHeader } from "@/components/solu-header"
 import { SoluHero } from "@/components/solu-hero"
 import { SoluTrack } from "@/components/solu-track"
-import { SoluFeatures } from "@/components/solu-features"
+import { SoluAppShowcase } from "@/components/solu-app-showcase"
 import { SoluTestimonials } from "@/components/solu-testimonials"
 import { SoluBlogPreview } from "@/components/solu-blog-preview"
 import { SoluFAQ } from "@/components/solu-faq"
@@ -14,13 +14,7 @@ export default function Home() {
       <SoluHeader />
       <SoluHero />
       <SoluTrack />
-      {/* Desktop: white → dark gradient bridge (track → features) */}
-      <div className="hidden sm:block h-24 bg-gradient-to-b from-white to-[#0D0D0D]" />
-      <SoluFeatures />
-      {/* Desktop: dark → warm white gradient bridge (features → testimonials) */}
-      <div className="hidden sm:block h-24 bg-gradient-to-b from-[#0D0D0D] to-[#FBF8F4]" />
-      {/* Mobile: white → warm white subtle bridge (features is hidden on mobile) */}
-      <div className="sm:hidden h-10 bg-gradient-to-b from-white to-[#FBF8F4]" />
+      <SoluAppShowcase />
       <SoluTestimonials />
       <SoluBlogPreview />
       <SoluFAQ />
