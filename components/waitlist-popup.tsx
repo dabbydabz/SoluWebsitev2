@@ -57,6 +57,8 @@ export function WaitlistPopup() {
 
   useEffect(() => {
     setCount(readCount())
+    // Paid members land on /welcome after checkout: never auto-open the sign-up pop-up there.
+    if (window.location.pathname.startsWith("/welcome")) return
     try { if (localStorage.getItem(STORAGE_KEY)) return } catch {}
     const t = setTimeout(() => {
       setVisible(true)

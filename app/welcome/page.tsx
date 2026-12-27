@@ -37,7 +37,7 @@ export default function WelcomePage() {
 
         {/* Logo */}
         <Link href="/" className="inline-block">
-          <img src="/images/solu-logo-full.png" alt="Solu" className="h-14 w-auto object-contain mx-auto" />
+          <img src="/images/solu-logo-full.png" alt="Solu" className="h-16 w-auto object-contain mx-auto" />
         </Link>
 
         {/* Heading */}
