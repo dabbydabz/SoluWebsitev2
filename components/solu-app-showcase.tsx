@@ -358,7 +358,7 @@ function ChipsChapter1({ p }: { p: MotionValue<number> }) {
   const opacityR = useTransform(p, [0.12, 0.2, 0.28, 0.34], [0, 1, 1, 0])
   return (
     <>
-      <motion.div style={{ opacity, x: xL }} className="absolute -left-[78px] top-[150px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl flex items-center gap-2">
+      <motion.div style={{ opacity, x: xL }} className="hidden sm:flex absolute -left-[150px] top-[150px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl items-center gap-2">
         <div className="w-7 h-7 rounded-full flex items-center justify-center bg-[#FBE3E8]">
           <Droplet size={13} color={ROSE} strokeWidth={2.2} />
         </div>
@@ -367,7 +367,7 @@ function ChipsChapter1({ p }: { p: MotionValue<number> }) {
           <p className="text-[12px] font-bold text-gray-900">Menstrual, day 2</p>
         </div>
       </motion.div>
-      <motion.div style={{ opacity: opacityR, x: xR }} className="absolute -right-[70px] top-[470px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl flex items-center gap-2">
+      <motion.div style={{ opacity: opacityR, x: xR }} className="hidden sm:flex absolute -right-[118px] top-[470px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl items-center gap-2">
         <div className="w-7 h-7 rounded-full flex items-center justify-center bg-[#FDEBD9]">
           <Zap size={13} color={ORANGE} strokeWidth={2.2} />
         </div>
@@ -506,7 +506,7 @@ function EventPopout({ p }: { p: MotionValue<number> }) {
   const chipX = useTransform(p, [0.74, 0.8], [30, 0])
   return (
     <>
-      <motion.div style={{ opacity: chipOpacity, x: chipX }} className="absolute -left-[70px] top-[120px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl flex items-center gap-2">
+      <motion.div style={{ opacity: chipOpacity, x: chipX }} className="hidden sm:flex absolute -left-[170px] top-[120px] bg-white/90 backdrop-blur rounded-2xl px-3.5 py-2.5 shadow-xl items-center gap-2">
         <div className="w-7 h-7 rounded-full flex items-center justify-center bg-[#EFE8F6]">
           <Sparkles size={13} color="#7A62A8" strokeWidth={2.2} />
         </div>
@@ -516,7 +516,7 @@ function EventPopout({ p }: { p: MotionValue<number> }) {
         </div>
       </motion.div>
 
-      <motion.div style={{ opacity, x, y }} className="absolute -right-[72px] top-[468px] w-[230px] bg-white rounded-2xl p-3 shadow-[0_30px_60px_rgba(80,30,60,0.25)]">
+      <motion.div style={{ opacity, x, y }} className="absolute -right-[80px] top-[505px] w-[230px] bg-white rounded-2xl p-3 shadow-[0_30px_60px_rgba(80,30,60,0.25)]">
         <div className="relative h-[70px] rounded-xl overflow-hidden bg-gradient-to-br from-[#F4A88A] via-[#E8A0B8] to-[#B48AE8] flex items-end p-2">
           <span className="absolute top-2 right-2 text-[8px] font-bold bg-white rounded-full px-2 py-0.5 text-gray-800">Hangout</span>
           <MapPin size={14} color="white" />
