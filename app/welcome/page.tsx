@@ -43,11 +43,7 @@ export default function WelcomePage() {
 
         {/* Heading */}
         <div className="mt-10 sm:mt-14 w-full max-w-xl">
-          <div className="inline-flex items-center gap-2 border border-[#F7941D]/60 text-[#F7941D] text-sm font-semibold px-5 py-2 rounded-full select-none">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#F7941D]" />
-            Solu+ is active
-          </div>
-          <h1 className="mt-5 font-black text-gray-900 leading-[1.1] tracking-tight whitespace-nowrap text-[9.5vw] sm:text-6xl">
+          <h1 className="font-semibold text-gray-900 leading-[1.1] tracking-tight whitespace-nowrap text-[9.5vw] sm:text-6xl">
             Welcome to <span className="font-light text-[1.1em]">Solu+</span>
           </h1>
           <p className="mt-4 text-[#3A3A3C] text-base leading-relaxed max-w-[340px] mx-auto">
