@@ -1,3 +1,4 @@
+import type { ReactNode } from "react"
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from "@/lib/app-links"
 
 const BUTTONS = [
@@ -24,17 +25,18 @@ const BUTTONS = [
 ]
 
 // Store download buttons. "light" = white buttons for dark pages.
-export function StoreButtons({ variant = "light" }: { variant?: "light" | "dark" }) {
+// appStoreNote: optional small line shown under the App Store button.
+export function StoreButtons({ variant = "light", appStoreNote }: { variant?: "light" | "dark"; appStoreNote?: ReactNode }) {
   const style =
     variant === "light"
       ? "bg-white text-[#0D0D0D] hover:bg-white/90"
       : "bg-[#0D0D0D] text-white hover:bg-black"
   const sub = variant === "light" ? "text-[#0D0D0D]/55" : "text-white/60"
   return (
-    <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 w-full max-w-[300px] sm:max-w-none mx-auto">
+    <div className="flex flex-col sm:flex-row items-stretch sm:items-start justify-center gap-3 w-full max-w-[300px] sm:max-w-none mx-auto">
       {BUTTONS.map((btn) => (
+        <div key={btn.title} className="flex flex-col items-stretch sm:items-center">
         <a
-          key={btn.title}
           href={btn.href}
           target="_blank"
           rel="noopener noreferrer"
@@ -47,6 +49,16 @@ export function StoreButtons({ variant = "light" }: { variant?: "light" | "dark"
             <span className="block text-[17px] font-bold leading-none">{btn.title}</span>
           </span>
         </a>
+        {btn.href === APP_STORE_URL && appStoreNote && (
+          <div className="mt-2 flex items-center justify-center gap-1.5 text-xs text-[#3A3A3C]/80">
+            <svg className="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 16v-4M12 8h.01" />
+            </svg>
+            <span>{appStoreNote}</span>
+          </div>
+        )}
+        </div>
       ))}
     </div>
   )

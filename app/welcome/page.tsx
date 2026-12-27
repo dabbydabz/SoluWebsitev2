@@ -47,13 +47,19 @@ export default function WelcomePage() {
             Welcome to <span className="font-light text-[1.1em]">Solu+</span>
           </h1>
           <p className="mt-4 text-[#3A3A3C] text-base leading-relaxed max-w-[380px] mx-auto">
-            Download Solu and sign in with Apple or Google using the same email you paid with (with Apple, choose <span className="font-semibold">Share My Email</span>). <span className="font-semibold">Solu+ is already on your account.</span>
+            Download Solu and sign in with Apple or Google using the same email you paid with.
+          </p>
+          <p className="mt-2 text-[#3A3A3C] text-base font-semibold">
+            Solu+ is already on your account.
           </p>
         </div>
 
         {/* Store buttons */}
         <div className="mt-8 w-full">
-          <StoreButtons variant="dark" />
+          <StoreButtons
+            variant="dark"
+            appStoreNote={<>With Apple, choose <span className="font-semibold">Share My Email</span></>}
+          />
         </div>
 
         {/* Unlocked card, same card style as the early-access form */}
