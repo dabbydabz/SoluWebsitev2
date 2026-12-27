@@ -10,7 +10,7 @@ import { SoluFooter } from "@/components/solu-footer"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-white overflow-x-hidden">
+    <main className="min-h-screen bg-white overflow-x-clip">
       <SoluHeader />
       <SoluHero />
       <SoluTrack />
