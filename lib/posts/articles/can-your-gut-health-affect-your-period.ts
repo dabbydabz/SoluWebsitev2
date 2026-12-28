@@ -12,7 +12,6 @@ const post: Post = {
   inAppFeed: true,
   image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=800&q=85",
   readTime: "6 min read",
-  trending: true,
   content: `
 <p>Gut health may affect your period, but studies so far show a link, not cause and effect. A <a href="https://www.nature.com/articles/s41467-026-80036-3" target="_blank" rel="noopener noreferrer">December 2026 study in Nature Communications</a> took gut samples from 498 Asian women planning a pregnancy, and those with irregular cycles had less diverse gut bacteria than those with regular ones.</p>
 

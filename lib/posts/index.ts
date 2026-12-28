@@ -146,6 +146,9 @@ import areYouStrongerDuringOvulation from "./articles/are-you-stronger-during-ov
 import whyAmISoAngryBeforeMyPeriod from "./articles/why-am-i-so-angry-before-my-period"
 import doIceBathsWorkForWomen from "./articles/do-ice-baths-work-for-women"
 import isHikingGoodForYourMentalHealth from "./articles/is-hiking-good-for-your-mental-health"
+import sideEffectsOfOestrogenAndProgesteroneHrt from "./articles/side-effects-of-oestrogen-and-progesterone-hrt"
+import howMuchDoesItCostToSeeAGynaecologistInDubai from "./articles/how-much-does-it-cost-to-see-a-gynaecologist-in-dubai"
+import canWeightLossInjectionsAffectYourPeriod from "./articles/can-weight-loss-injections-affect-your-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -295,6 +298,9 @@ export const posts: Post[] = [
   whyAmISoAngryBeforeMyPeriod,
   doIceBathsWorkForWomen,
   isHikingGoodForYourMentalHealth,
+  sideEffectsOfOestrogenAndProgesteroneHrt,
+  howMuchDoesItCostToSeeAGynaecologistInDubai,
+  canWeightLossInjectionsAffectYourPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {

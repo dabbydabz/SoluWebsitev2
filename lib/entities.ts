@@ -101,6 +101,8 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Premenstrual Irritability", pattern: /\bpremenstrual (anger|irritability)\b|\bangry before (my|your|a) period\b/i },
   { name: "Cold Water Immersion", pattern: /\bice baths?\b|\bcold[- ]water immersion\b|\bcold plung(e|es|ing)\b/i },
   { name: "Hiking", pattern: /\bhik(e|es|ing)\b/i },
+  { name: "Gynaecologist Consultation", pattern: /\bsee a gyna?ecologist\b|\bgyna?ecologist (visit|consultation|appointment)s?\b/i },
+  { name: "GLP-1 Medicines", pattern: /\bGLP-1\b|\bweight loss injections?\b|\bsemaglutide\b|\btirzepatide\b/i },
 ]
 
 const MIN_ENTITIES = 2

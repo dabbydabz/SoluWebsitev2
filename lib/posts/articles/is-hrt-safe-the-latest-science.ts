@@ -51,7 +51,7 @@ const post: Post = {
 <p>Emerging research is also examining HRT's role in reducing long-term Alzheimer's risk in women. Two-thirds of Alzheimer's patients are female, and oestrogen plays a significant neuroprotective role. The <a href="https://www.certaintynews.com/article/in-2026-womens-health-research-will-finally-focus-on-midlife" target="_blank" rel="noopener noreferrer">2026 research agenda in women's health</a> has made brain health during the menopause transition a priority area.</p>
 
 <h2>What are the risks of HRT?</h2>
-<p>All HRT carries some level of risk, and the balance differs by individual:</p>
+<p>Everyday effects such as headaches and spotting are covered separately in <a href="/blog/side-effects-of-oestrogen-and-progesterone-hrt">the side effects of oestrogen and progesterone HRT</a>. All HRT carries some level of risk, and the balance differs by individual:</p>
 <ul>
   <li>Combined HRT (oestrogen and progestogen) is associated with a small increase in breast cancer risk with longer use, though the absolute risk for most women is modest and comparable to other lifestyle factors such as alcohol consumption</li>
   <li>Oral oestrogen tablets increase blood clot risk; transdermal (patch or gel) oestrogen does not carry the same risk</li>

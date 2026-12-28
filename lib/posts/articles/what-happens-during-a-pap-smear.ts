@@ -26,7 +26,7 @@ const post: Post = {
   <li>A soft brush collects a small sample of cells from the cervix.</li>
   <li>The speculum is closed and removed, and the clinician leaves while you dress.</li>
 </ol>
-<p>The <a href="https://www.nhs.uk/tests-and-treatments/cervical-screening/what-happens/" target="_blank" rel="noopener noreferrer">NHS</a> states: "You're in control of the cervical screening test and can ask to stop at any time." A chaperone or a female clinician can be requested when booking.</p>
+<p>The <a href="https://www.nhs.uk/tests-and-treatments/cervical-screening/what-happens/" target="_blank" rel="noopener noreferrer">NHS</a> states: "You're in control of the cervical screening test and can ask to stop at any time." A chaperone or a female clinician can be requested when booking. Published prices are compared in <a href="/blog/how-much-does-it-cost-to-see-a-gynaecologist-in-dubai">the cost of seeing a gynaecologist in Dubai</a>.</p>
 
 <h2>When in Your Cycle Should You Book a Pap Smear?</h2>
 <p>Book a Pap smear for a day when you are not on your period. The <a href="https://www.nhs.uk/tests-and-treatments/cervical-screening/how-to-book/" target="_blank" rel="noopener noreferrer">NHS booking advice</a> is to rearrange if bleeding starts on the day. ACOG says a test during a period is possible, but another time is better because blood can hide abnormal cells.</p>
