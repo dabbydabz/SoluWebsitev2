@@ -11,8 +11,8 @@ function welcomeEmailHtml(name: string): string {
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>You're in.</title>
 </head>
-<body style="margin:0;padding:0;background:#F5F4F2;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
-<table width="100%" cellpadding="0" cellspacing="0" bgcolor="#F5F4F2" style="background:#F5F4F2;padding:40px 16px;">
+<body style="margin:0;padding:0;background-color:#FBE9E4;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;">
+<table width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#FBE9E4" style="background-color:#FBE9E4;background-image:radial-gradient(circle at 0% 0%, rgba(244,168,138,0.75) 0%, rgba(244,168,138,0) 55%),radial-gradient(circle at 100% 0%, rgba(180,138,232,0.6) 0%, rgba(180,138,232,0) 50%),radial-gradient(circle at 100% 100%, rgba(243,180,140,0.8) 0%, rgba(243,180,140,0) 55%);padding:40px 16px;">
   <tr>
     <td align="center">
       <table width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;">
@@ -28,38 +28,42 @@ function welcomeEmailHtml(name: string): string {
         <tr>
           <td bgcolor="#ffffff" style="background:#ffffff;border-radius:20px;padding:36px 32px;border:1px solid #E8E6E3;">
 
-            <!-- Founding member pill -->
-            <table cellpadding="0" cellspacing="0" style="margin-bottom:24px;">
-              <tr>
-                <td bgcolor="#FEF3E7" style="background:#FEF3E7;border:1px solid #F7941D;border-radius:100px;padding:5px 14px;">
-                  <span style="color:#C97415;font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;">Founding Member</span>
-                </td>
-              </tr>
-            </table>
-
             <!-- Heading -->
             <h1 style="margin:0 0 16px;font-size:26px;font-weight:800;line-height:1.2;color:#111111;letter-spacing:-0.3px;">
               You're in, ${firstName}.
             </h1>
 
             <!-- Body -->
-            <p style="margin:0 0 12px;font-size:15px;line-height:1.7;color:#555555;">
-              You just locked in one of the first 300 founding member spots. That means <strong style="color:#111111;">AED 149.99/year, locked in forever</strong>, even as the price goes up.
+            <p style="margin:0 0 24px;font-size:15px;line-height:1.7;color:#555555;">
+              The first 300 members to subscribe get Solu+ at <strong style="color:#111111;">AED 149.99/year, locked in forever</strong>, even as the price goes up. Your spot is waiting.
             </p>
-            <p style="margin:0 0 28px;font-size:15px;line-height:1.7;color:#555555;">
-              <strong style="color:#111111;">Solu is live.</strong> Download it now on iPhone or Android.
+
+            <!-- Claim button -->
+            <table cellpadding="0" cellspacing="0" width="100%" style="margin-bottom:10px;">
+              <tr>
+                <td align="center">
+                  <a href="https://solu-api-uae.azurewebsites.net/v1/checkout/founding?src=welcome-email" style="display:block;background:#F7941D;color:#ffffff;font-size:16px;font-weight:700;text-decoration:none;padding:16px 12px;border-radius:100px;text-align:center;">
+                    Claim my founding member spot
+                  </a>
+                </td>
+              </tr>
+            </table>
+            <p style="margin:0 0 28px;font-size:12px;color:#999999;text-align:center;">Starts with a 7-day free trial.</p>
+
+            <p style="margin:0 0 20px;font-size:15px;line-height:1.7;color:#555555;">
+              <strong style="color:#111111;">Solu is live.</strong> Download it and sign in with the same email you pay with (on Apple, choose Share My Email). Solu+ will already be on your account.
             </p>
 
             <!-- Store buttons -->
             <table cellpadding="0" cellspacing="0" width="100%" style="margin-bottom:28px;">
               <tr>
                 <td align="center" width="50%" style="padding:0 6px 0 0;">
-                  <a href="https://apps.apple.com/ae/app/solu-womens-wellness-cycle/id6844181669" style="display:block;background:#F7941D;color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 12px;border-radius:100px;text-align:center;">
+                  <a href="https://apps.apple.com/ae/app/solu-womens-wellness-cycle/id6844181669" style="display:block;background:#ffffff;color:#C97415;border:1.5px solid #F7941D;font-size:15px;font-weight:700;text-decoration:none;padding:12px 12px;border-radius:100px;text-align:center;">
                     App Store
                   </a>
                 </td>
                 <td align="center" width="50%" style="padding:0 0 0 6px;">
-                  <a href="https://play.google.com/store/apps/details?id=com.solu.solumobile" style="display:block;background:#F7941D;color:#ffffff;font-size:15px;font-weight:700;text-decoration:none;padding:14px 12px;border-radius:100px;text-align:center;">
+                  <a href="https://play.google.com/store/apps/details?id=com.solu.solumobile" style="display:block;background:#ffffff;color:#C97415;border:1.5px solid #F7941D;font-size:15px;font-weight:700;text-decoration:none;padding:12px 12px;border-radius:100px;text-align:center;">
                     Google Play
                   </a>
                 </td>
@@ -74,9 +78,9 @@ function welcomeEmailHtml(name: string): string {
             </table>
 
             <!-- Blog nudge -->
-            <p style="margin:0 0 4px;font-size:12px;color:#999999;text-transform:uppercase;letter-spacing:0.05em;">In the meantime</p>
+            <p style="margin:0 0 4px;font-size:12px;color:#999999;text-transform:uppercase;letter-spacing:0.05em;">From the blog</p>
             <a href="https://solu.ae/blog" style="color:#111111;font-size:15px;font-weight:600;text-decoration:none;">
-              Read our latest on the blog
+              Read our latest articles
             </a>
 
           </td>
@@ -177,7 +181,7 @@ export async function POST(req: NextRequest) {
           ? resend.emails.send({
               from: "Solu <hello@solu.ae>",
               to: trimmedEmail,
-              subject: "You're in. Here's what happens next.",
+              subject: "You're in. Claim your founding member spot.",
               html: welcomeEmailHtml(firstName),
             })
           : Promise.resolve(),
