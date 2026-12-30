@@ -151,6 +151,7 @@ import howMuchDoesItCostToSeeAGynaecologistInDubai from "./articles/how-much-doe
 import canWeightLossInjectionsAffectYourPeriod from "./articles/can-weight-loss-injections-affect-your-period"
 import canYouFocusBetterInTheFollicularPhase from "./articles/can-you-focus-better-in-the-follicular-phase"
 import whyAmISoTiredOnMyPeriod from "./articles/why-am-i-so-tired-on-my-period"
+import canYouOvulateTwiceInOneMonth from "./articles/can-you-ovulate-twice-in-one-month"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -305,6 +306,7 @@ export const posts: Post[] = [
   canWeightLossInjectionsAffectYourPeriod,
   canYouFocusBetterInTheFollicularPhase,
   whyAmISoTiredOnMyPeriod,
+  canYouOvulateTwiceInOneMonth,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
