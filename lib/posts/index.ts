@@ -152,6 +152,7 @@ import canWeightLossInjectionsAffectYourPeriod from "./articles/can-weight-loss-
 import canYouFocusBetterInTheFollicularPhase from "./articles/can-you-focus-better-in-the-follicular-phase"
 import whyAmISoTiredOnMyPeriod from "./articles/why-am-i-so-tired-on-my-period"
 import canYouOvulateTwiceInOneMonth from "./articles/can-you-ovulate-twice-in-one-month"
+import whyAmIConstipatedBeforeMyPeriod from "./articles/why-am-i-constipated-before-my-period"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -307,6 +308,7 @@ export const posts: Post[] = [
   canYouFocusBetterInTheFollicularPhase,
   whyAmISoTiredOnMyPeriod,
   canYouOvulateTwiceInOneMonth,
+  whyAmIConstipatedBeforeMyPeriod,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
