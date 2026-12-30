@@ -154,6 +154,7 @@ import whyAmISoTiredOnMyPeriod from "./articles/why-am-i-so-tired-on-my-period"
 import canYouOvulateTwiceInOneMonth from "./articles/can-you-ovulate-twice-in-one-month"
 import whyAmIConstipatedBeforeMyPeriod from "./articles/why-am-i-constipated-before-my-period"
 import doesHikingCountAsCardioOrStrengthTraining from "./articles/does-hiking-count-as-cardio-or-strength-training"
+import doesJournalingHelpWithAnxiety from "./articles/does-journaling-help-with-anxiety"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -311,6 +312,7 @@ export const posts: Post[] = [
   canYouOvulateTwiceInOneMonth,
   whyAmIConstipatedBeforeMyPeriod,
   doesHikingCountAsCardioOrStrengthTraining,
+  doesJournalingHelpWithAnxiety,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
