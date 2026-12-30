@@ -149,6 +149,7 @@ import isHikingGoodForYourMentalHealth from "./articles/is-hiking-good-for-your-
 import sideEffectsOfOestrogenAndProgesteroneHrt from "./articles/side-effects-of-oestrogen-and-progesterone-hrt"
 import howMuchDoesItCostToSeeAGynaecologistInDubai from "./articles/how-much-does-it-cost-to-see-a-gynaecologist-in-dubai"
 import canWeightLossInjectionsAffectYourPeriod from "./articles/can-weight-loss-injections-affect-your-period"
+import canYouFocusBetterInTheFollicularPhase from "./articles/can-you-focus-better-in-the-follicular-phase"
 
 export type { Post } from "./types"
 export { EDITORIAL_REVIEW_PROCESS } from "./types"
@@ -301,6 +302,7 @@ export const posts: Post[] = [
   sideEffectsOfOestrogenAndProgesteroneHrt,
   howMuchDoesItCostToSeeAGynaecologistInDubai,
   canWeightLossInjectionsAffectYourPeriod,
+  canYouFocusBetterInTheFollicularPhase,
 ]
 
 export function getPostBySlug(slug: string): Post | undefined {
