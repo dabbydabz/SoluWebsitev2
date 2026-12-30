@@ -103,6 +103,7 @@ const ENTITY_PATTERNS: { name: string; pattern: RegExp }[] = [
   { name: "Hiking", pattern: /\bhik(e|es|ing)\b/i },
   { name: "Gynaecologist Consultation", pattern: /\bsee a gyna?ecologist\b|\bgyna?ecologist (visit|consultation|appointment)s?\b/i },
   { name: "GLP-1 Medicines", pattern: /\bGLP-1\b|\bweight loss injections?\b|\bsemaglutide\b|\btirzepatide\b/i },
+  { name: "Period Fatigue", pattern: /\btired (on|during) (my|your|a) period\b|\bperiod (fatigue|tiredness)\b/i },
 ]
 
 const MIN_ENTITIES = 2
