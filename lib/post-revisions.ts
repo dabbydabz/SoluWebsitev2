@@ -20,6 +20,7 @@
 //   eff5c42  2026-11-01  Monthly article patch (Answer Blocks, verified PMID citations, comparison tables, internal links)
 //   92893d4  2026-12-01  Monthly article patch (corrected miscited PMID, evidence-scope trust lines, question H2s, specific app links)
 //   8fa1bf0  2027-01-01  Monthly article patch (corrected citations, rewritten Answer Blocks, 2025 wearable accuracy studies)
+//   2ba96f8  2027-01-01  Citation fixes in what-foods-help-balance-hormones-naturally
 //
 // The monthly article-patch cron should append to this map when it patches a post.
 
@@ -27,6 +28,7 @@ export const postRevisions: Record<string, string> = {
   "eating-for-your-cycle": "2027-01-01",
   "which-health-tracker-is-best-for-women": "2027-01-01",
   "top-health-apps-for-women": "2027-01-01",
+  "what-foods-help-balance-hormones-naturally": "2027-01-01",
   "understanding-your-four-cycle-phases": "2026-12-01",
   "how-to-train-with-your-cycle": "2026-12-01",
   "which-health-app-is-most-accurate-for-women": "2026-11-01",
