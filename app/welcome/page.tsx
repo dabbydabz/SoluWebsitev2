@@ -5,6 +5,7 @@ import { StoreButtons } from "@/components/store-buttons"
 export const metadata: Metadata = {
   title: "Welcome to Solu+ | Solu",
   description: "Your Solu+ membership is active. Download Solu to get started.",
+  alternates: { canonical: "https://www.solu.ae/welcome" },
   robots: { index: false, follow: false },
 }
 
