@@ -3,7 +3,7 @@ import type { Post } from "../types"
 const post: Post = {
   slug: "what-foods-help-balance-hormones-naturally",
   title: "What Foods Help Balance Hormones Naturally?",
-  excerpt: "What you eat directly influences how your hormones behave. The right foods can reduce PMS, support ovulation, stabilise mood, and keep your cycle more regular. Here is a practical, evidence-based guide to eating for hormonal balance.",
+  excerpt: "No single food balances hormones, but what you eat can affect hormone levels, and some nutrients may ease certain PMS symptoms. Here is a practical guide to what the research shows.",
   date: "June 8, 2026",
   category: "Nutrition",
   phase: "General",

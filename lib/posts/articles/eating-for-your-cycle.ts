@@ -3,7 +3,7 @@ import type { Post } from "../types"
 const post: Post = {
   slug: "eating-for-your-cycle",
   title: "What Should I Eat During Each Phase of My Menstrual Cycle?",
-  excerpt: "Your nutritional needs genuinely shift throughout your cycle, and eating to support those shifts can reduce PMS, stabilise energy, and help you feel far more consistent month to month. Here is a practical guide to cycle-synced nutrition.",
+  excerpt: "Eating for your cycle may ease some PMS symptoms, but the evidence for matching specific foods to each phase is still limited. Here is a practical guide to what to eat in each phase and what the research supports.",
   date: "May 10, 2026",
   category: "Nutrition",
   phase: "General",
